@@ -40,11 +40,11 @@ Solo puedes estar en la lista de los grados que pusiste por delante del que te h
 
 Si no entras en el grado que querías, puedes empezar otro y pedir más adelante el cambio de estudios o de universidad.
 
-- Como mínimo, te tienen que reconocer **30 créditos** en el grado al que quieres ir. Conviene empezar en un grado con asignaturas parecidas.
+- Como mínimo, te tienen que reconocer **30 créditos** en el grado al que quieres ir, y algunas universidades piden más: la UAH exige casi dos cursos completos. Conviene empezar en un grado con asignaturas parecidas.
 - Las plazas son limitadas y no todos los centros las ofrecen. Cada universidad fija sus requisitos, sus plazos y cómo ordena las solicitudes.
 - También puedes repetir la preinscripción y, si entras, pedir que te reconozcan los créditos aprobados.
 
-No es una vía garantizada: consulta las condiciones antes de elegir el grado de partida. Más información en la [UPM](https://admision.upm.es/grado), la [UC3M](https://www.uc3m.es/grado/admision/solicitud/traslado/espana) y la [UCM (Facultad de Geografía e Historia)](https://geografiaehistoria.ucm.es/cambio-de-universidad-y-o-estudios-universitarios).
+No es una vía garantizada: consulta las condiciones antes de elegir el grado de partida. La web compara lo que pide cada una de las seis universidades, con plazas, puntuaciones y normativa, en el apartado «Traslados».
 
 ## Archivos
 
