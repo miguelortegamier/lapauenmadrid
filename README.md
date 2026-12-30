@@ -2,7 +2,7 @@
 
 Web sobre la PAU, las notas de corte y la lista de espera en la Comunidad de Madrid.
 
-Esta web trata de ayudar a los estudiantes de 2º de bachillerato en general y a los que quieren estudiar un grado en la Comunidad de Madrid en particular.
+Esta web trata de ayudar a los estudiantes de 2º de bachillerato en general y a los que quieren estudiar un grado en la Comunidad de Madrid en particular. 
 
 ## Cómo se calcula la nota de corte de admisión
 
