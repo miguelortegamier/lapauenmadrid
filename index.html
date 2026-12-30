@@ -24,6 +24,7 @@ nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);dis
 .scroll{overflow-x:auto}
 nav a{flex:none;padding:12px 12px;min-height:44px;text-decoration:none;font-weight:600;color:var(--ink)}nav a:hover{text-decoration:underline}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px}
+.par{row-gap:0}.par>div{display:grid;grid-row:span 2;grid-template-rows:subgrid;margin-bottom:20px}.par h2{font-size:clamp(28px,3.2vw,36px)}
 .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 36px}
 .hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 56px;align-items:center}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
@@ -82,18 +83,19 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
 <section class="band" id="nota">
-<h2>Nota de acceso: tu Bachillerato pesa más que la PAU</h2>
-<div class="g2">
+<div class="g2 par">
+<div><h2>Nota de acceso: tu Bachillerato pesa más que la PAU</h2>
 <div><h3>Nota de acceso (CAU), hasta 10</h3>
 <p class="formula">CAU = 0,6 × Bachillerato + 0,4 × fase de acceso</p>
 <ul><li>La fase de acceso es la media de cuatro exámenes obligatorios de 90 minutos: Lengua Castellana y Literatura II, Historia de España o Historia de la Filosofía, primera lengua extranjera y la materia obligatoria de tu modalidad.</li>
 <li>Esa media tiene que ser de 4 o más para poder hacer el cálculo.</li>
-<li>Con una CAU de 5 o más tienes acceso a la universidad. No caduca, y si te vuelves a presentar cuenta la mejor.</li></ul></div>
+<li>Con una CAU de 5 o más tienes acceso a la universidad. No caduca, y si te vuelves a presentar cuenta la mejor.</li></ul></div></div>
+<div><h2>Nota de admisión: no olvides las optativas</h2>
 <div><h3>Nota de admisión, hasta 14</h3>
 <p class="formula">Admisión = CAU + a × M1 + b × M2</p>
 <ul><li>M1 y M2 son las dos materias que más te suman, con un 5 o más. Cada grado les da un peso (a, b) de 0,1 o 0,2, así que tu nota cambia según el grado que pidas.</li>
 <li>Puedes examinarte de hasta tres materias en la fase voluntaria, más una segunda lengua extranjera. También puede ponderar la materia obligatoria de modalidad.</li>
-<li>Las notas de la fase voluntaria valen para el curso siguiente y los dos posteriores.</li></ul></div>
+<li>Las notas de la fase voluntaria valen para el curso siguiente y los dos posteriores.</li></ul></div></div>
 </div></section>
 
 <section class="band tint" id="calculadora">
