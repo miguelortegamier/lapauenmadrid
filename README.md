@@ -2,6 +2,9 @@
 
 Web sobre la PAU, las notas de corte y la lista de espera en la Comunidad de Madrid.
 
+Esta web trata de ayudar a los estudiantes de 2º de bachillerato en general y a los que quiern estudiar un grado en la Comunidad de Madrid en particular.
+
+
 ## Archivos
 
 - `index.html`: la página, con sus textos.
