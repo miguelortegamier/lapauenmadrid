@@ -51,7 +51,9 @@ button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .out b.big{display:block;font-size:54px;font-weight:800;font-variant-numeric:tabular-nums}.out span{display:block}.out hr{border:0;border-top:1px solid #ffffff66;margin:16px 0}.out a{color:#fff}
 .formula{font:700 clamp(18px,2.6vw,25px)/1.35 Archivo,sans-serif;margin:0 0 14px;max-width:none}
 #nube{margin-top:44px}#nube h3{font-size:22px}#nube h3+p{max-width:none}#nsvg svg{display:block;overflow:visible;touch-action:pan-y}#nsvg text{font:15px 'Source Sans 3',sans-serif;fill:var(--ink)}#nsvg .ej{fill:var(--soft)}#nsvg .et{stroke:var(--bg);stroke-width:4px;paint-order:stroke;pointer-events:none}#nsvg .s{font-weight:700}#nsvg circle{fill:var(--c1);stroke:var(--bg);stroke-width:2}#nsvg .fi{fill:var(--c2)}#nsvg .aro{fill:none;stroke:var(--c1)}#nsvg .aro.fi{stroke:var(--c2)}.rej{stroke:var(--line);stroke-width:1;opacity:.6}.ten{stroke:var(--soft);stroke-width:2;stroke-dasharray:7 6}#ninfo{min-height:52px;margin-top:12px;max-width:none}#ninfo button{margin-left:6px}.ley{font-size:15px;color:var(--soft);display:flex;align-items:center;gap:8px}.ley i{width:13px;height:13px;border-radius:50%;background:var(--c2)}.ley .t{width:26px;height:0;border-radius:0;background:none;border-top:2px dashed var(--soft);margin-left:14px}
-.out .bt{background:#fff;color:#1b3fc4}.dosb{display:flex;flex-wrap:wrap;gap:10px}.bt{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:8px 16px;border-radius:6px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}.bt[hidden]{display:none}
+.out .bt{background:#fff;color:#1b3fc4}.bml{min-height:36px;padding:4px 12px;font-size:15px;margin:8px 0 4px}.bml[aria-pressed=true]{border-color:var(--link);color:var(--link)}.tiro li .bml{display:inline-block;width:auto;min-height:32px;padding:3px 10px;border:1.5px solid var(--line);background:var(--bg);text-decoration:none;font-size:14px;margin:6px 0 2px}.tiro li .bml[aria-pressed=true]{border-color:var(--link)}
+.anade{align-items:end}.anade button{justify-self:start}.lol{list-style:none;padding:0;margin:16px 0;max-width:900px}.lol li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:6px 14px;align-items:start;margin:0;padding:14px 0;border-top:1px solid var(--line)}.lol li:last-child{border-bottom:1px solid var(--line)}.lol .num{font:800 24px/1.1 Archivo,sans-serif;color:var(--link)}.lol small{display:block;color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}.lol .aqui{background:var(--tint);border-radius:8px;padding-inline:10px}.mov3{display:flex;gap:6px}.mov3 button{width:44px;padding:0;font-size:18px}@media(max-width:600px){.lol li{grid-template-columns:28px minmax(0,1fr)}.mov3{grid-column:2}}#lcu:empty,#lres:empty{display:none}#lbo[hidden]{display:none}#lres p{max-width:none}
+.dosb{display:flex;flex-wrap:wrap;gap:10px}.bt{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:8px 16px;border-radius:6px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}.bt[hidden]{display:none}
 #gv:empty{display:none}#gv{margin:10px 0}
 .tasas{max-width:760px;margin:0}.tasas+.note{margin-top:14px}#ficha>h3~h3{font-size:22px}.tasas .n{padding-right:0;padding-left:12px}#ficha h3+p{max-width:none}
 @media(max-width:600px){.tasas .n{padding-left:7px}.tasas th{font-size:13px}.tasas td.n b{font-size:16px}}
@@ -112,7 +114,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <label for="demanda"><span id="ld"></span><input id="demanda" type="range" min="10" max="80" value="60"></label></div>
 </div></div></header>
 
-<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
+<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#milista">Mi lista</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
 
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
@@ -120,6 +122,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <h2>¿Qué quieres saber?</h2>
 <ul class="lista">
 <li class="yo"><a href="#entro"><b>¿Dónde entraría?</b><span>Pon tus notas y mira qué grados tendrías a tiro.</span></a></li>
+<li><a href="#milista"><b>Mi lista de 12</b><span>Guarda tus grados y ordénalos como en la preinscripción.</span></a></li>
 <li><a href="#grado"><b>¿De qué va cada grado?</b><span>Qué se estudia, en qué se trabaja y dónde está.</span></a></li>
 <li><a href="#nota"><b>Tu nota</b><span>Cómo se calcula y qué materias te suman más.</span></a></li>
 <li><a href="#corte"><b>Notas de corte</b><span>Qué son y cómo han cambiado desde 2013.</span></a></li>
@@ -146,12 +149,23 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <p class="note" id="gn">Las notas que aparecen al abrir son un ejemplo: cámbialas por las tuyas. Se guardan solo en este dispositivo.</p>
 <div class="dosb"><button id="gr" type="button">Volver al ejemplo</button><button id="gz" type="button">Limpiar</button></div></div>
 <div>
-<div id="r1"><div class="bar b2"><label for="gu">Universidad<select id="gu"></select></label><label for="gq">Filtrar por grado<input id="gq" type="search" placeholder="Enfermería, ingeniería, ADE…"></label></div>
+<p id="lcu" aria-live="polite"></p><div id="r1"><div class="bar b2"><label for="gu">Universidad<select id="gu"></select></label><label for="gq">Filtrar por grado<input id="gq" type="search" placeholder="Enfermería, ingeniería, ADE…"></label></div>
 <p id="gc" aria-live="polite"></p><div class="g3 pesos tiro" id="gl"></div></div>
 <div id="r2"><div class="bar b2"><label for="hu">Universidad<select id="hu"></select></label><label for="ht">Grado<select id="ht"></select></label></div>
 <div id="hr" aria-live="polite"></div></div>
 </div></div>
-<p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usamos las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>.</p>
+<p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usamos las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>. De ella solo hay resultados de la UPM, la UCM y la UAH: la UAM, la UC3M y la URJC no los publican.</p>
+</section>
+
+<section class="band" id="milista">
+<h2>Mi lista de 12</h2>
+<p>Guarda los grados que te interesan y ponlos en orden: primero el que más quieres, aunque sea difícil. Es un borrador para pensar. <b>No envía nada:</b> la solicitud de verdad se hace en junio, en la preinscripción. La lista se guarda solo en este dispositivo.</p>
+<div class="bar b2 anade"><label for="lu">Universidad<select id="lu"></select></label><label for="lt">Grado<select id="lt"></select></label><button type="button" id="lmas">Añadir a mi lista</button></div>
+<p id="lav" aria-live="polite"></p>
+<ol id="lol" class="lol"></ol>
+<div id="lres" aria-live="polite"></div>
+<div class="dosb" id="lbo"><button type="button" id="lcop">Copiar la lista</button><button type="button" id="lvac">Vaciar la lista</button></div>
+<p class="note" id="lno" style="margin-top:20px">Tu nota sale de lo que has escrito en <a href="#entro">¿Dónde entraría?</a> y se compara con los cortes de julio de 2026. Los de 2027 serán otros, así que es una orientación, no una garantía de plaza. Antes de rellenar la preinscripción, lee <a href="#estrategia">cómo pensar la lista</a>.</p>
 </section>
 
 <section class="band" id="grado">
@@ -287,7 +301,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))">
 <div><h3>Tu orden real de preferencia</h3><p>Es lo más importante. El sistema te da la mejor opción de tu lista a la que llegue tu nota. Para ser admitido en un grado da igual que lo pongas en la 1.ª opción o en la 12.ª: solo cuenta tu nota de admisión.</p></div>
 <div><h3>Arriba, los difíciles que de verdad quieres</h3><p>Con realismo, puedes poner en las primeras posiciones grados en los que sea difícil entrar. No te quitan opciones en los siguientes.</p></div>
-<div><h3>Abajo, alguno en el que sea fácil entrar</h3><p>Asegúrate de terminar la lista con algún grado que te guste y en el que sea razonablemente fácil entrar, para no quedarte sin plaza.</p></div>
+<div><h3>Abajo, alguno en el que sea fácil entrar</h3><p>Asegúrate de terminar la lista con algún grado que te guste y en el que sea razonablemente fácil entrar, para no quedarte sin plaza. Puedes ensayarlo en <a href="#milista">Mi lista de 12</a>.</p></div>
 <div><h3>Mira también lo que viene después</h3><p>Ten en cuenta <a href="#bajada">cuánto bajó la nota con la lista de espera</a> en años anteriores y las opciones de <a href="#traslados">traslado de expediente</a> en los cursos siguientes.</p></div>
 </div></section>
 <section class="band">
@@ -509,7 +523,7 @@ $('reset').onclick=()=>{put(ej);calc(true)};
 $('limpia').onclick=()=>{put(Object.fromEntries(ids.map(i=>[i,/^[pq]/.test(i)?'0':''])));calc(true);$('nb').focus()};
 /* lleva las notas a «¿Dónde entraría?»; los nombres de las materias solo se conservan si ya vinieron de aquí */
 $('pasa').onclick=()=>{const e=[1,2,3,4].map(i=>num($('e'+i).value)),g=store.get('pau-paso')&&store.get('pau-entro'),v={b:$('nb').value.trim(),f:f3(Math.round((e.reduce((a,b)=>a+b,0)/4+1e-9)*1000)/1000).replace(/,?0+$/,''),m:['e4','v1','v2','v3',''].map((i,j)=>[g&&g.m?.[j]?.[0]||'',i?$(i).value.trim():''])};
- store.set('pau-entro',v);store.set('pau-paso',true);if(eM.length){ponE(v);avisoE();$('gq').value='';$('gu').value='';verE(1)}};put(store.get('pau-calc')||ej);
+ store.set('pau-entro',v);store.set('pau-paso',true);if(eM.length){ponE(v);avisoE();pintaML();$('gq').value='';$('gu').value='';verE(1)}};put(store.get('pau-calc')||ej);
 
 /* preferencias */
 const pr=['Medicina, UCM','Medicina, UAM','Enfermería, UCM','Fisioterapia, URJC','Biología, UAH'];let adm=2;
@@ -560,9 +574,52 @@ const CORTES=fetch('notas.json').then(r=>r.json()).then(d=>{Y=d[0].cursos;ROWS=d
  lista();chart();pars();calc();POND.then(entro).catch(()=>{$('gc').textContent='No se han podido cargar las ponderaciones. Recarga la página.'})}).catch(()=>{$('cuenta').textContent='No se han podido cargar las notas de corte. Recarga la página.'});
 calc();
 
+/* qué pasó en la lista de espera de un estudio, con el último curso que tenemos: m = nota más baja a la que se llegó */
+const CALLAN=['UAM','UC3M','URJC'];
+function espe(r){if(CALLAN.includes(r.u))return{txt:`La ${r.u} no publica los resultados de su lista de espera.`};
+ const a=ESP[r.u+'|'+r.t]?.at(-1);if(!a)return{txt:r.u5===5?`En julio no se llenó: el corte fue 5,000.`:'No hemos encontrado datos de su lista de espera.'};
+ const[c,ini,l]=a,act=c===Y.at(-1);if(!l)return{hay:1,txt:`En ${c} no quedaron plazas para la lista de espera.`};
+ const m=Math.min(...l.map(x=>x[1])),con=r.u==='UPM'&&l[0][0]?'con el primer reparto de la lista de espera':'con la lista de espera';
+ const v=con.includes('primer')&&ESP[r.u+'|'+r.t].at(-2),fin=v&&v[2]?` En ${v[0]}, al acabar todos los repartos, había pasado de ${f3(v[1])} a ${f3(Math.min(...v[2].map(x=>x[1])))}.`:'';
+ return{hay:1,m:act?m:null,txt:(ini-m<.0005?`En ${c} el corte no bajó ${con}.`:`En ${c} el corte bajó ${con} de ${f3(ini)} a ${f3(m)}.`)+fin}}
+const enlaceB=r=>espe(r).hay?` <a href="#bajada" data-baja="${r.i}">Ver los datos</a>`:'';
+document.addEventListener('click',e=>{const a=e.target.closest('[data-baja]');if(a){const r=ROWS[+a.dataset.baja];verBaja(r.u,r.t)}},true);
+
+/* mi lista de 12: ML guarda los id de ROWS en orden */
+const enML=r=>ML.includes(r.id),txML=r=>enML(r)?'En mi lista ✓':'Añadir a mi lista',botML=(r,q='')=>`<button type="button" class="bml" data-ml="${r.i}" aria-pressed="${enML(r)}" aria-label="${enML(r)?'Quitar de mi lista':'Añadir a mi lista'}: ${esc(r.t)}, ${r.u}">${txML(r)}${q}</button>`;
+function guardaML(){store.set('pau-lista',ML);for(const b of document.querySelectorAll('[data-ml]')){const r=ROWS[+b.dataset.ml];b.textContent=txML(r);b.setAttribute('aria-pressed',enML(r));b.setAttribute('aria-label',(enML(r)?'Quitar de mi lista: ':'Añadir a mi lista: ')+r.t+', '+r.u)}pintaML()}
+function ponML(r){if(enML(r))ML=ML.filter(x=>x!==r.id);else if(ML.length>=12)return false;else ML.push(r.id);guardaML();return true}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ml]');if(b&&!ponML(ROWS[+b.dataset.ml]))b.textContent='Tu lista ya tiene 12'});
+/* nota de acceso del estudiante, o el motivo por el que no se puede calcular */
+function cauE(){const d=datosE();if(d.err)return{err:d.err};if(d.f==null)return{err:'Falta la media que esperas en los cuatro exámenes obligatorios.'};if(d.f<4)return{err:'Hace falta al menos un 4 de media en los cuatro exámenes obligatorios.'};const cau=r3(.6*d.b+.4*d.f);return cau<5?{err:'Tu nota de acceso sale a '+f3(cau)+' y hace falta un 5.'}:{d,cau}}
+const TRAMO=d=>d>=.5?'Con margen':d>-.5?'Justo':d>=-1.5?'Difícil':'Muy lejos';
+function filasML(){const c=cauE();return{c,l:ML.map(id=>ROWS.find(r=>r.id===id)).filter(Boolean).map(r=>{const n=c.err||r.p==null?null:r3(c.cau+suma(eG[r.p],c.d.ms));return{r,n,d:n==null||r.u5==null?null:r3(n-r.u5),e:espe(r)}})}}
+const ran=(a,b)=>a+(b-a===1?' y ':' a ')+b;
+function pintaML(){if(!eG.length)return;const{c,l}=filasML(),N=l.length,k=l.findIndex(x=>x.d>=0&&x.d!=null);
+ $('lcu').innerHTML=N?`Tienes ${N===1?'un grado':N+' grados'} en <a href="#milista">Mi lista</a>.`:'';$('lbo').hidden=!N;$('lmas').disabled=N>=12;
+ const g=store.get('pau-entro'),ej=!g||JSON.stringify(g)===JSON.stringify(ejE);
+ $('lav').innerHTML=!N?'Todavía no has añadido ningún grado. Elige uno aquí arriba, o pulsa «Añadir a mi lista» en <a href="#entro">¿Dónde entraría?</a>':c.err?`<b>No podemos calcular tu nota.</b> ${c.err} Revísala en <a href="#entro">¿Dónde entraría?</a>`:ej?'<b>Ahora mismo se usan las notas de ejemplo.</b> Pon las tuyas en <a href="#entro">¿Dónde entraría?</a>':`${N} de 12 opciones. Tu nota de acceso sería <b>${f3(c.cau)}</b>.`;
+ $('lol').innerHTML=l.map(({r,n,d,e},i)=>`<li class="${i===k?'aqui':''}"><span class="num">${i+1}</span><div><b>${esc(r.t)}, ${r.u}</b><small>${d==null?`Corte ${f3(r.u5)||'sin dato'}`:`<b>${TRAMO(d)}</b> · tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}`}</small><small>${d!=null&&d<0&&e.m!=null&&n>=e.m?`<b>Con esa nota podrías haber entrado por lista de espera.</b> `:''}${e.txt}${enlaceB(r)}</small>${PRUEBA(r)?`<small><b>${PRUEBA(r)[0]}</b></small>`:''}</div><div class="mov3"><button type="button" data-k="-1" data-n="${i}" aria-label="Subir ${esc(r.t)}, ${r.u}"${i?'':' disabled'}>↑</button><button type="button" data-k="1" data-n="${i}" aria-label="Bajar ${esc(r.t)}, ${r.u}"${i<N-1?'':' disabled'}>↓</button><button type="button" data-k="0" data-n="${i}" aria-label="Quitar ${esc(r.t)}, ${r.u}">×</button></div></li>`).join('');
+ let t='';if(N&&!c.err){const x=l[k];
+  t=k<0?`<p><b>Con los cortes de julio de 2026 te habrías quedado sin plaza en esta lista.</b> Añade al final algún grado que te guste y en el que tengas margen. Después aún quedaría la <a href="#espera">lista de espera</a>.</p>`:`<p><b>Con los cortes de julio de 2026 te habrían dado la opción ${k+1}: ${esc(x.r.t)}, ${x.r.u}.</b>${k?` Podrías haber pedido lista de espera en ${k===1?'la opción 1':'las opciones '+ran(1,k)}.`:' Al ser la primera, no tendrías lista de espera que pedir.'}${k<N-1?` ${k===N-2?`La opción ${N} no habría`:`Las opciones ${ran(k+2,N)} no habrían`} contado: comprueba que ${k===N-2?'no la prefieres':'no prefieres ninguna'} antes que esa.`:''}</p>`;
+  if(k>=0&&!l.some(x=>x.d>=.5))t+=`<p><b>No tienes ningún grado con margen.</b> Si los cortes suben medio punto, te quedarías sin plaza. Piensa en añadir al final uno que te guste y en el que te sobre nota.</p>`}
+ $('lres').innerHTML=t}
+$('lol').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const n=+b.dataset.n,q=+b.dataset.k;
+ /* ML puede tener algún id que ya no existe: se limpia antes de mover */
+ ML=ML.filter(id=>ROWS.some(r=>r.id===id));if(q){[ML[n],ML[n+q]]=[ML[n+q],ML[n]]}else ML.splice(n,1);guardaML();
+ const f=q?($('lol').querySelector(`[data-n="${n+q}"][data-k="${q}"]:not(:disabled)`)||$('lol').querySelector(`[data-n="${n+q}"][data-k="${-q}"]`)):$('lol').querySelector(`[data-n="${Math.min(n,ML.length-1)}"][data-k="0"]`);(f||$('lmas')).focus()};
+function iniML(){$('lu').innerHTML=Object.entries(UN).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+ const op=()=>$('lt').innerHTML=eR.filter(r=>r.u===$('lu').value).sort((a,b)=>a.t.localeCompare(b.t,'es')).map(r=>`<option value="${r.i}">${esc(r.t)}</option>`).join('');$('lu').value='UCM';op();$('lu').oninput=op;
+ $('lmas').onclick=()=>{const r=ROWS[+$('lt').value];if(enML(r))$('lav').innerHTML=`<b>${esc(r.t)}, ${r.u}, ya está en tu lista.</b>`;else ponML(r)};
+ $('lvac').onclick=()=>{if(confirm('¿Vaciar tu lista?')){ML=[];guardaML();$('lu').focus()}};
+ $('lcop').onclick=async()=>{const{l}=filasML(),x=l.map(({r,n,d},i)=>`${i+1}. ${r.t}, ${r.u}${d==null?'':` (mi nota ${f3(n)}, corte de 2026 ${f3(r.u5)})`}`).join('\n');try{await navigator.clipboard.writeText(x);$('lcop').textContent='Copiada'}catch{$('lcop').textContent='No se ha podido copiar'}setTimeout(()=>$('lcop').textContent='Copiar la lista',2500)};
+ const g=store.get('pau-lista');ML=Array.isArray(g)?g.filter(id=>ROWS.some(r=>r.id===id)).slice(0,12):[];pintaML()}
+/* vuelve a pintar lo que depende de la lista de espera, que se carga aparte */
+function refresca(){if(!eG.length)return;modo===1?tiro():meta();pintaML()}
+
 /* ¿dónde entro? */
 const ejE={b:'8,2',f:'7,5',m:[['Matemáticas II','7,25'],['Biología','8'],['Química','6,5'],['',''],['','']]};
-let eM=[],eG=[],eR=[],modo=1,abE={},filE=false;
+let ESP={},verBaja=()=>{},ML=[],eM=[],eG=[],eR=[],modo=1,abE={},filE=false;
 const r3=x=>Math.round((x+1e-9)*1000)/1000;
 function leeE(){return{b:$('gb').value,f:$('gf').value,m:[0,1,2,3,4].map(i=>[$('gs'+i).value,$('gx'+i).value])}}
 function ponE(v){$('gb').value=v.b;$('gf').value=v.f;v.m.forEach(([a,n],i)=>{$('gs'+i).value=eM.includes(a)?a:'';$('gx'+i).value=n})}
@@ -588,7 +645,7 @@ function tiro(){const d=datosE();const no=t=>{$('gc').textContent=t;$('gl').inne
  $('gc').innerHTML=l.length?`Tu nota de acceso sería <b>${f3(cau)}</b>. ${lejos?`Hay además ${lejos===1?'un estudio que te habría quedado':lejos+' estudios que te habrían quedado'} a más de punto y medio.`:''} Pulsa un grado para ver qué nota necesitarías.`:'Ningún estudio coincide con ese filtro.';
  if(!filE)abE=Object.fromEntries([...$('gl').querySelectorAll('.tg')].map(d=>[d.dataset.h,d.open]));filE=MQ.matches&&t.length>0;
  $('gl').innerHTML=l.length?G.map(([h,x,c])=>{const k=l.filter(c).sort((a,b)=>(h==='Difícil'?b.d-a.d:b.r.u5-a.r.u5)||a.r.t.localeCompare(b.r.t,'es'));
-  return`<details class="tg" data-h="${h}"${(filE?k.length>0:abE[h]??(!MQ.matches||h==='Justo'))?' open':''}><summary><h3>${h} (${k.length})</h3></summary><p class="note">${x}</p><ul tabindex="0" aria-label="${h}">${k.map(({r,n,d})=>`<li><button type="button" data-i="${r.i}">${esc(r.t)}, ${r.u}</button><small>Tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}${PRUEBA(r)?`<br><b>${PRUEBA(r)[0]}</b>`:''}</small></li>`).join('')||'<li>Ninguno</li>'}</ul></details>`}).join(''):''}
+  return`<details class="tg" data-h="${h}"${(filE?k.length>0:abE[h]??(!MQ.matches||h==='Justo'))?' open':''}><summary><h3>${h} (${k.length})</h3></summary><p class="note">${x}</p><ul tabindex="0" aria-label="${h}">${k.map(({r,n,d})=>`<li><button type="button" data-i="${r.i}">${esc(r.t)}, ${r.u}</button><small>Tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}${PRUEBA(r)?`<br><b>${PRUEBA(r)[0]}</b>`:''}${d<0?(z=>z==null||z>=r.u5?'':n>=z?`<br><b>Podrías haber entrado por lista de espera: bajó hasta ${f3(z)}</b>`:`<br>Con la lista de espera bajó hasta ${f3(z)}`)(espe(r).m):''}</small>${botML(r)}</li>`).join('')||'<li>Ninguno</li>'}</ul></details>`}).join(''):''}
 const PRUEBA=r=>r.u!=='UPM'?'':/INEF/.test(r.t)?['Además pide una prueba física','Para entrar hay que superar una <a href="https://admision.upm.es/grado/pruebasINEF">prueba física</a>, con su propio plazo. En 2026, la inscripción fue del 5 al 16 de junio y las pruebas, del 22 al 26 de junio.']:/Diseño de Moda/.test(r.t)?['Además pide una entrevista','Para entrar hay que hacer una <a href="https://admision.upm.es/grado/pruebaCSDMM">entrevista de acceso con muestra de trabajos</a>, con su propio plazo. En 2026, la primera inscripción fue del 18 al 29 de mayo.']:'';
 function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u5,g=eG[r.p];
  if(d.err){$('hr').innerHTML=`<p>${d.err}</p>`;return}
@@ -603,11 +660,11 @@ function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u
  if(n!=null)t+=`<p>Con el ${f2(d.f)} que esperas, tu nota aquí sería <b>${f3(n)}</b>: ${r3(n-c)>=0?`${f3(r3(n-c))} puntos por encima de ese corte.`:`te habrían faltado ${f3(r3(c-n))} puntos.`}</p>`;
  if(n!=null&&n<c&&w&&topeM>=c){const m=wm?(c-cau)/(wm/10):99,mejor=wm<w?' Con otras materias podrías sumar más en este grado: están en la lista de abajo.':'';
   t+=!wm?`<p>No has elegido ninguna materia que sume en este grado. Mira abajo cuáles suman.</p>`:m<=10?`<p>También podrías haber llegado con mejores notas en tus materias: con esa misma media, habrías necesitado un <b>${f2(Math.max(5,Math.ceil(m*100-1e-6)/100))}</b> en ${nm}${mias.length>1?', de media':''}.${mejor}</p>`:`<p>Solo con ${nm} no habrías llegado, ni con ${mias.length>1?'dos dieces':'un 10'}: tendrías que subir también la media de los cuatro exámenes obligatorios.${mejor}</p>`}
- $('hr').innerHTML=`<div class="meta">${h}</div>${PRUEBA(r)?`<p><b>Además de la nota:</b> ${PRUEBA(r)[1]}</p>`:''}${t}<h3>Materias que suman en este grado</h3><p><b>Ponderan 0,2:</b> ${de2.map(esc).join(', ')||'ninguna'}.</p><p><b>Ponderan 0,1:</b> ${de1.map(esc).join(', ')||'ninguna'}.</p>${g[3]?`<p class="note">${{1:'Historia de España / Historia de la Filosofía: solo pondera Historia de la Filosofía.',2:'Lengua extranjera adicional: solo pondera Francés.',3:'La tabla oficial da dos pesos distintos para este doble grado: consúltalo en la UAM.'}[g[3]]}</p>`:''}`}
+ $('hr').innerHTML=`<div class="meta">${h}</div>${PRUEBA(r)?`<p><b>Además de la nota:</b> ${PRUEBA(r)[1]}</p>`:''}${t}<p><b>Lista de espera:</b> ${n!=null&&n<c&&espe(r).m!=null&&n>=espe(r).m?'con tu nota podrías haber entrado por ella. ':''}${espe(r).txt}${enlaceB(r)}</p>${botML(r)}<h3 style="margin-top:24px">Materias que suman en este grado</h3><p><b>Ponderan 0,2:</b> ${de2.map(esc).join(', ')||'ninguna'}.</p><p><b>Ponderan 0,1:</b> ${de1.map(esc).join(', ')||'ninguna'}.</p>${g[3]?`<p class="note">${{1:'Historia de España / Historia de la Filosofía: solo pondera Historia de la Filosofía.',2:'Lengua extranjera adicional: solo pondera Francés.',3:'La tabla oficial da dos pesos distintos para este doble grado: consúltalo en la UAM.'}[g[3]]}</p>`:''}`}
 function gradosE(i){const l=eR.filter(r=>r.u===$('hu').value).sort((a,b)=>a.t.localeCompare(b.t,'es'));$('ht').innerHTML=l.map(r=>`<option value="${r.i}">${esc(r.t)}</option>`).join('');if(i!=null)$('ht').value=i;meta()}
 function verE(m){modo=m;$('r1').hidden=m!==1;$('r2').hidden=m!==2;for(const i of[1,2]){$('m'+i).className=i===m?'on':'';$('m'+i).setAttribute('aria-pressed',i===m)}m===1?tiro():meta()}
 function fichas(M,G,F,TA){
- const f1=x=>x.toFixed(1).replace('.',',')+' %';
+ const f1=x=>x.toFixed(1).replace('.',',')+' %',baja=r=>{const e=espe(r);return e.hay?`<p style="margin-top:8px">${e.txt}${enlaceB(r)}</p>`:''};
  const de=(u,t)=>ROWS.find(r=>r.u===u&&r.t===t),li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
  F.forEach(f=>f.n=f.corto||f.t);F.sort((a,b)=>a.n.localeCompare(b.n,'es'));$('fg').innerHTML=F.map((f,i)=>`<option value="${i}">${esc(f.n)}</option>`).join('');
  const pinta=()=>{const f=F[+$('fg').value],r=de(f.u,f.t),g=G[r.p][2],pesan=k=>M.filter((m,i)=>g[i]===k),a=r.o.at(-2),S=f.sedes||[],PA=ROWS.filter(x=>x.u===f.u&&x.g===f.t&&x.u5!=null),TG=TA&&TA.grados[f.t],DO=(f.dobles||[]).map(t=>de(f.u,t)),nom=x=>x.t.replace(' (PARS)',''),donde=x=>`<b>${esc(x.escuela)}</b><p>${esc(x.dir)}. ${/^Campus/.test(x.campus)?'':'Campus: '}${esc(x.campus)}.</p><p>${esc(x.metro)}.</p><p><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(x.mapa)}" target="_blank" rel="noopener">Ver en OpenStreetMap</a></p>`;
@@ -623,7 +680,7 @@ ${TG?`Tasa de rendimiento de ${TA.curso} (créditos aprobados de los matriculado
 6. Tres preguntas que debería hacerme antes de elegirlo.
 Usa el plan de estudios oficial de la UPM y enlázalo. Distingue lo que dice la universidad de lo que es opinión tuya. Si no estás seguro de algo, dilo y no lo inventes.`;
   $('ficha').innerHTML=`<h3>${esc(f.n)}</h3><p>${f.va}</p>${f.aviso?`<p class="aviso">${f.aviso}</p>`:''}
-<div class="datos"><div><span>Nota de corte de ${Y.at(-1)}${f.sede?` (${esc(f.sede)})`:''}</span><b class="big">${f3(r.u5)}</b><span>${a!=null?`${f3(a)} el curso anterior`:''}</span>${TG?`<span style="margin-top:12px">Estudiantes nuevos en ${TA.curso}${S.length?', los dos campus':''}</span>${TG.length>1?`<p>${TG.map(x=>`${esc(x[0].replace(/ \(.*/,''))}: <b style="display:inline">${x[4]}</b>`).join('<br>')}</p>`:`<b>${TG[0][4]}</b>`}`:''}</div><div><span>Duración</span><b>${f.anos}</b><span style="margin-top:12px">Ponderan 0,2</span><p>${esc(pesan('2').join(', ')||'Ninguna')}</p></div><div><span>Dónde se estudia</span>${donde(f)}</div>${S.map(x=>{const y=de(f.u,x.t),z=y.o.at(-2);return `<div><span>Nota de corte de ${Y.at(-1)} (${esc(x.sede)})</span><b class="big">${f3(y.u5)}</b><span>${z!=null?`${f3(z)} el curso anterior`:''}</span>${donde(x)}</div>`}).join('')}</div>${PA.map(x=>`<div class="tpars"><p><b>Este grado tiene PARS: ${esc(nom(x))}</b> (corte ${f3(x.u5)}). Es un programa que une ${esc(x.c.replace('Grado en','el Grado en').replace('+ Máster','y el Máster'))}. Se pide aparte en la preinscripción y tiene su propia nota de corte. <a href="#pars">Qué es un PARS</a></p></div>`).join('')}${DO.length?`<p><b>También en doble grado:</b> ${DO.map(x=>`${esc(x.t)} (corte ${f3(x.u5)})`).join('; ')}.</p>`:''}
+<div class="datos"><div><span>Nota de corte de ${Y.at(-1)}${f.sede?` (${esc(f.sede)})`:''}</span><b class="big">${f3(r.u5)}</b><span>${a!=null?`${f3(a)} el curso anterior`:''}</span>${baja(r)}${botML(r)}${TG?`<span style="margin-top:12px">Estudiantes nuevos en ${TA.curso}${S.length?', los dos campus':''}</span>${TG.length>1?`<p>${TG.map(x=>`${esc(x[0].replace(/ \(.*/,''))}: <b style="display:inline">${x[4]}</b>`).join('<br>')}</p>`:`<b>${TG[0][4]}</b>`}`:''}</div><div><span>Duración</span><b>${f.anos}</b><span style="margin-top:12px">Ponderan 0,2</span><p>${esc(pesan('2').join(', ')||'Ninguna')}</p></div><div><span>Dónde se estudia</span>${donde(f)}</div>${S.map(x=>{const y=de(f.u,x.t),z=y.o.at(-2);return `<div><span>Nota de corte de ${Y.at(-1)} (${esc(x.sede)})</span><b class="big">${f3(y.u5)}</b><span>${z!=null?`${f3(z)} el curso anterior`:''}</span>${baja(y)}${botML(y)}${donde(x)}</div>`}).join('')}</div>${PA.map(x=>`<div class="tpars"><p><b>Este grado tiene PARS: ${esc(nom(x))}</b> (corte ${f3(x.u5)}). Es un programa que une ${esc(x.c.replace('Grado en','el Grado en').replace('+ Máster','y el Máster'))}. Se pide aparte en la preinscripción y tiene su propia nota de corte. <a href="#pars">Qué es un PARS</a></p></div>`).join('')}${DO.length?`<p><b>También en doble grado:</b> ${DO.map(x=>`${esc(x.t)} (corte ${f3(x.u5)})`).join('; ')}.</p>`:''}
 <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))"><div><h3>Asignaturas clave</h3>${li(f.clave)}</div><div><h3>Trabajos habituales</h3>${li(f.trabajos)}<p><b>Ten en cuenta:</b> ${f.ojo}</p></div>
 <div><h3>Grados parecidos</h3>${li(f.otros.map(([u,t,x])=>`<b>${esc(t)}, ${u}</b> (corte ${f3(de(u,t).u5)}). ${x}`))}</div><div><h3>Pregúntate</h3>${li(f.preguntas)}</div></div>
 ${TG?`<h3>¿Cuánto se aprueba?</h3><p>${TG.length<2?`En ${TA.curso}, de cada 100 créditos matriculados en este grado se aprobaron ${Math.round(TG[0][1])}. En el conjunto de los grados de la UPM fueron ${Math.round(TA.media[0])}.`:`Estas son las tasas de cada grado en ${TA.curso}.`}</p>
@@ -659,16 +716,16 @@ function entro([M,G]){eM=M;eG=G;eR=ROWS.filter(r=>r.p!=null&&r.u5!=null);
  $('gm').innerHTML=[0,1,2,3,4].map(i=>`<div class="row"><select id="gs${i}" aria-label="Materia ${i+1}"><option value="">Elige materia</option>${o}</select><input id="gx${i}" inputmode="decimal" aria-label="Nota de la materia ${i+1}"></div>`).join('');
  const us=Object.entries(UN).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');$('gu').innerHTML='<option value="">Todas</option>'+us;$('hu').innerHTML=us;
  const g=store.get('pau-entro');ponE(g&&g.m?.length===5?g:ejE);
- const cambia=()=>{store.set('pau-entro',leeE());avisoE();modo===1?tiro():meta()};
+ const cambia=()=>{store.set('pau-entro',leeE());avisoE();modo===1?tiro():meta();pintaML()};
  for(const i of['gb','gf',...[0,1,2,3,4].flatMap(i=>['gs'+i,'gx'+i])])$(i).addEventListener('input',cambia);
  $('gr').onclick=()=>{store.set('pau-paso',false);ponE(ejE);cambia()};$('gz').onclick=()=>{store.set('pau-paso',false);ponE({b:'',f:'',m:Array(5).fill(['',''])});cambia();$('gb').focus()};$('gu').oninput=$('gq').oninput=tiro;$('m1').onclick=()=>verE(1);$('m2').onclick=()=>verE(2);
  $('hu').oninput=()=>gradosE();$('ht').oninput=meta;
- $('gl').onclick=e=>{const b=e.target.closest('button');if(b){const r=ROWS[+b.dataset.i];$('hu').value=r.u;gradosE(r.i);verE(2);$('m2').focus({preventScroll:true});ir(MQ.matches?'r2':'entro')}};
- avisoE();$('hu').value='UCM';gradosE(eR.find(r=>r.u==='UCM'&&r.t==='Enfermería')?.i);verE(1)}
+ $('gl').onclick=e=>{const b=e.target.closest('button[data-i]');if(b){const r=ROWS[+b.dataset.i];$('hu').value=r.u;gradosE(r.i);verE(2);$('m2').focus({preventScroll:true});ir(MQ.matches?'r2':'entro')}};
+ iniML();avisoE();$('hu').value='UCM';gradosE(eR.find(r=>r.u==='UCM'&&r.t==='Enfermería')?.i);verE(1)}
 
 /* ponderaciones */
-const POND=fetch('ponderaciones.json').then(r=>r.json());
-Promise.all([POND,fetch('fichas.json').then(r=>r.json()),CORTES,fetch('tasas.json').then(r=>r.json()).catch(()=>null)]).then(([[M,G],F,,TA])=>fichas(M,G,F,TA)).catch(()=>{$('ficha').textContent='No se han podido cargar las fichas. Recarga la página.'});
+const POND=fetch('ponderaciones.json').then(r=>r.json()),ESPERA=fetch('espera.json').then(r=>r.json()).then(E=>{for(const e of E)ESP[e.u+'|'+e.t]=e.a;refresca();return E});
+Promise.all([POND,fetch('fichas.json').then(r=>r.json()),CORTES,fetch('tasas.json').then(r=>r.json()).catch(()=>null),ESPERA.catch(()=>null)]).then(([[M,G],F,,TA])=>fichas(M,G,F,TA)).catch(()=>{$('ficha').textContent='No se han podido cargar las fichas. Recarga la página.'});
 POND.then(([M,G])=>{
  const cuenta=(i,v)=>G.filter(g=>g[2][i]===v).length;
  $('pm').innerHTML=M.map((m,i)=>[m,i]).sort((a,b)=>a[0].localeCompare(b[0],'es')).map(([m,i])=>`<option value="${i}">${esc(m)}</option>`).join('');$('pm').value=M.indexOf('Biología');
@@ -682,7 +739,7 @@ POND.then(([M,G])=>{
 }).catch(()=>{$('pc').textContent='No se han podido cargar las ponderaciones. Recarga la página.'});
 
 /* notas tras lista de espera */
-fetch('espera.json').then(r=>r.json()).then(E=>{
+ESPERA.then(E=>{
  const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],fe=d=>d?`${+d.slice(8)} ${MES[+d.slice(5,7)-1]}`:'';
  const TX={UCM:'Cada punto es la nota más baja admitida en ese llamamiento por el cupo general, calculada a partir de los <a href="https://www.ucm.es/listas-de-espera">listados de la UCM</a>; la fecha es la del listado. Un grado solo aparece cuando hubo plazas que ofrecer. De 2024-25 hemos localizado 30 listados y faltan los anteriores al 22 de julio; de 2025-26 no hemos encontrado los de la convocatoria ordinaria. No se incluyen los grados con corte 5,000, que no tenían lista de espera en julio.',
  UPM:'Datos de las tablas de la UPM: <a href="https://admision.upm.es/themes/admision/sfs/NotasCorteListaEspera_2022-2023.pdf">2022-23</a>, <a href="https://admision.upm.es/themes/admision/sfs/NotasCorteListaEspera_2023-2024.pdf">2023-24</a>, <a href="https://admision.upm.es/gsfs/SFS18084">2024-25</a>, <a href="https://www.upm.es/gsfs/SFS35319">2025-26</a> y <a href="https://admision.upm.es/gsfs/SFS52878">2026-27</a>. Hasta 2025-26 publica una sola nota final, sin fecha. La de 2026-27 es la del primer reparto, del 17 de julio; hubo otro el 22 de julio cuya nota no aparece en la tabla.',
@@ -704,7 +761,7 @@ fetch('espera.json').then(r=>r.json()).then(E=>{
  function sel2(){cur=E.find(r=>r.u===$('eu').value&&r.t===$('et').value);pinta()}
  function uni(t){const u=$('eu').value,l=E.filter(r=>r.u===u).sort((a,b)=>a.t.localeCompare(b.t,'es'));$('et').innerHTML=l.map(r=>`<option>${esc(r.t)}</option>`).join('');$('et').value=l.some(r=>r.t===t)?t:l[0].t;
   $('en').innerHTML=TX[u].replace('@N',{8:'octava',9:'novena',10:'décima',11:'undécima',12:'duodécima'}[Math.max(...E.filter(r=>r.u==='UAH').map(r=>r.a[0][2].length))+1]);sel2()}
- $('eu').oninput=()=>uni($('eu').value==='UPM'?'Ingeniero/a Industrial (PARS)':'Medicina');$('et').oninput=sel2;uni('Medicina');
+ $('eu').oninput=()=>uni($('eu').value==='UPM'?'Ingeniero/a Industrial (PARS)':'Medicina');$('et').oninput=sel2;uni('Medicina');verBaja=(u,t)=>{$('eu').value=u;uni(t)};
  let W=0;new ResizeObserver(()=>{const w=$('er').clientWidth;if(w!==W){W=w;pinta()}}).observe($('er'));
 }).catch(()=>{$('er').textContent='No se han podido cargar las notas de lista de espera. Recarga la página.'});
 
