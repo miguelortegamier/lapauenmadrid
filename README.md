@@ -52,6 +52,7 @@ No es una vía garantizada: consulta las condiciones antes de elegir el grado de
 - `notas.json`: notas de corte por estudio y curso.
 - `ponderaciones.json`: ponderaciones de las materias para 2027-28.
 - `espera.json`: notas de corte tras la lista de espera.
+- `fichas.json`: textos de las fichas de «¿De qué va cada grado?».
 
 Los datos salen de los documentos oficiales enlazados en el apartado «Fuentes» de la web.
 
