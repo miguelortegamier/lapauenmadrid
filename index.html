@@ -22,10 +22,9 @@ ul,ol{margin:0 0 14px;padding-left:22px;max-width:68ch}li{margin-bottom:6px}
 nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:safe center;gap:4px;padding:0 max(5vw,16px);z-index:5}
 @media(min-width:900px){nav{position:sticky;top:0}}
 .scroll{overflow-x:auto}
-nav a{flex:none;padding:12px 12px;min-height:44px;text-decoration:none;font-weight:600;color:var(--ink)}nav a:hover{text-decoration:underline}
+nav a{flex:none;margin:4px 0;padding:6px 12px;border:1.5px solid transparent;border-radius:6px;text-decoration:none;font-weight:600;color:var(--ink)}nav a:hover{background:var(--tint)}nav a[aria-current]{background:var(--blue);border-color:var(--blue);color:#fff}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px}
 .par{row-gap:0}.par>div{display:grid;grid-row:span 2;grid-template-rows:subgrid;margin-bottom:20px}.par h2{font-size:clamp(28px,3.2vw,36px)}
-nav a.yo{background:var(--blue);color:#fff;border-radius:6px;margin:4px 6px 4px 0;padding:8px 14px;min-height:0}
 .entro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 48px;align-items:start}@media(max-width:900px){.entro{grid-template-columns:minmax(0,1fr)}}
 .entro .row{grid-template-columns:minmax(0,1fr) 84px}
 .modo{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
@@ -114,7 +113,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <label for="demanda"><span id="ld"></span><input id="demanda" type="range" min="10" max="80" value="60"></label></div>
 </div></div></header>
 
-<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
+<nav class="scroll" aria-label="Apartados"><a href="#entro">¿Dónde entraría?</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
 
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
@@ -795,6 +794,11 @@ function modoMovil(){const m=MQ.matches,ya=document.documentElement.classList.co
  POR=m?5:25;pag=0;if(ROWS.length)lista();
  if(m){plegar();ver(location.hash.slice(1))}
  else{if($('menu').open)$('menu').close();deshacer.splice(0).reverse().forEach(f=>f());BANDAS.forEach(b=>b.hidden=b.id==='inicio');document.querySelectorAll('.tg').forEach(d=>d.open=true);if(grupo!=='inicio')$(grupo).scrollIntoView()}}
+/* ordenador: el menú marca el apartado que se está leyendo */
+const NV=document.querySelector('nav');let marcado=null,espM=0;
+function marca(){espM=0;if(MQ.matches)return;const y=Math.max(140,innerHeight*.3);let g=null;for(const b of BANDAS)if(!b.hidden&&b.getBoundingClientRect().top<=y)g=b.dataset.g;
+ if(g===marcado)return;marcado=g;for(const a of NV.children){if(a.hash==='#'+g){a.setAttribute('aria-current','true');NV.scrollLeft=a.offsetLeft-NV.offsetLeft-(NV.clientWidth-a.offsetWidth)/2}else a.removeAttribute('aria-current')}}
+for(const e of['scroll','resize'])addEventListener(e,()=>{espM||=requestAnimationFrame(marca)},{passive:true});marca();
 MQ.addEventListener('change',modoMovil);
 addEventListener('hashchange',()=>{if(MQ.matches)ver(location.hash.slice(1),true)});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||!MQ.matches)return;if($('menu').open)$('menu').close();if(a.hash===location.hash){e.preventDefault();ver(a.hash.slice(1),true)}});
