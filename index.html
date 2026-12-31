@@ -77,21 +77,21 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div><h1>La PAU en Madrid</h1>
 <p style="margin-top:18px;font-size:20px">Cómo se pasa de los exámenes a una plaza en las seis universidades públicas: tu nota, la nota de corte, la preinscripción y la lista de espera.</p>
 <p>Exámenes de 2027: 31 de mayo y 1, 2 y 3 de junio. Extraordinaria: 29 y 30 de junio y 1 de julio.</p>
-<p style="margin:0"><a href="#entro">Mira dónde entras con tu nota</a> o <a href="#historico">busca una nota de corte</a></p></div>
+<p style="margin:0"><a href="#entro">Mira dónde entrarías con tu nota</a> o <a href="#historico">busca una nota de corte</a></p></div>
 <div><b>Así aparece una nota de corte (ejemplo inventado)</b>
 <div id="sim" role="img" aria-label="Solicitantes ordenados por nota; el último que obtiene plaza marca la nota de corte"></div>
 <div class="two"><label for="plazas"><span id="lp"></span><input id="plazas" type="range" min="5" max="60" value="28"></label>
 <label for="demanda"><span id="ld"></span><input id="demanda" type="range" min="10" max="80" value="60"></label></div>
 </div></div></header>
 
-<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entro?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
+<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
 
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
 <section class="band tint" id="entro">
-<h2>¿Dónde entro con mi nota?</h2>
-<p>Pon tu media de Bachillerato y lo que esperas sacar en la PAU. Calculamos tu nota de admisión en cada grado, con sus ponderaciones, y la comparamos con la última nota de corte.</p>
-<div class="modo" role="group" aria-label="Qué quieres saber"><button type="button" id="m1">¿Qué grados tengo a tiro?</button><button type="button" id="m2">¿Qué nota necesito para un grado?</button></div>
+<h2>¿Dónde entraría con mi nota?</h2>
+<p>Pon tu media de Bachillerato y lo que esperas sacar en la PAU. Calculamos la nota de admisión que tendrías en cada grado y la comparamos con la última nota de corte, la de julio de 2026 (curso 2026-27). <b>Te dice dónde habrías entrado entonces, no dónde entrarás en 2027:</b> la nota de corte cambia cada año.</p>
+<div class="modo" role="group" aria-label="Qué quieres saber"><button type="button" id="m1">¿Qué grados tendría a tiro?</button><button type="button" id="m2">¿Qué nota necesitaría para un grado?</button></div>
 <div class="entro">
 <div><h3>Tus notas</h3>
 <div class="row"><label for="gb">Media de Bachillerato</label><input id="gb" inputmode="decimal"></div>
@@ -107,7 +107,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div id="r2"><div class="bar b2"><label for="hu">Universidad<select id="hu"></select></label><label for="ht">Grado<select id="ht"></select></label></div>
 <div id="hr" aria-live="polite"></div></div>
 </div></div>
-<p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usa las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>.</p>
+<p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usamos las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>.</p>
 </section>
 
 <section class="band" id="nota">
@@ -494,9 +494,9 @@ function tiro(){const d=datosE();const no=t=>{$('gc').textContent=t;$('gl').inne
  const cau=r3(.6*d.b+.4*d.f);if(cau<5)return no('Tu nota de acceso sale a '+f3(cau)+' y hace falta un 5 para entrar en la universidad.');
  const t=norm($('gq').value).split(/\s+/).filter(Boolean),u=$('gu').value;
  const l=eR.filter(r=>(!u||r.u===u)&&t.every(w=>(r.k+(/administracion y dir/.test(r.k)?' ade':'')).includes(w))).map(r=>{const n=r3(cau+suma(eG[r.p],d.ms));return{r,n,d:r3(n-r.u5)}});
- const G=[['Con margen','Superas el último corte en medio punto o más',x=>x.d>=.5],['Justo','A menos de medio punto, por arriba o por abajo',x=>x.d<.5&&x.d>-.5],['Difícil','Te faltan entre medio punto y punto y medio',x=>x.d<=-.5&&x.d>=-1.5]];
+ const G=[['Con margen',`Habrías superado el corte de ${Y.at(-1)} en medio punto o más`,x=>x.d>=.5],['Justo','Habrías quedado a menos de medio punto, por arriba o por abajo',x=>x.d<.5&&x.d>-.5],['Difícil','Te habrían faltado entre medio punto y punto y medio',x=>x.d<=-.5&&x.d>=-1.5]];
  const lejos=l.filter(x=>x.d<-1.5).length;
- $('gc').innerHTML=l.length?`Tu nota de acceso es <b>${f3(cau)}</b>. ${lejos?`Hay además ${lejos===1?'un estudio que queda':lejos+' estudios que quedan'} a más de punto y medio.`:''} Pulsa un grado para ver qué nota necesitas.`:'Ningún estudio coincide con ese filtro.';
+ $('gc').innerHTML=l.length?`Tu nota de acceso sería <b>${f3(cau)}</b>. ${lejos?`Hay además ${lejos===1?'un estudio que te habría quedado':lejos+' estudios que te habrían quedado'} a más de punto y medio.`:''} Pulsa un grado para ver qué nota necesitarías.`:'Ningún estudio coincide con ese filtro.';
  $('gl').innerHTML=l.length?G.map(([h,x,c])=>{const k=l.filter(c).sort((a,b)=>(h==='Difícil'?b.d-a.d:b.r.u5-a.r.u5)||a.r.t.localeCompare(b.r.t,'es'));
   return`<div><h3>${h} (${k.length})</h3><p class="note">${x}</p><ul tabindex="0" aria-label="${h}">${k.map(({r,n,d})=>`<li><button type="button" data-i="${r.i}">${esc(r.t)}, ${r.u}</button><small>Tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}</small></li>`).join('')||'<li>Ninguno</li>'}</ul></div>`}).join(''):''}
 function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u5,g=eG[r.p];
@@ -505,11 +505,11 @@ function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u
   need=Math.ceil((c-.6*d.b-s)/.4*100-1e-6)/100,min=Math.max(4,Math.ceil((5-.6*d.b)/.4*100-1e-6)/100),f2=x=>x.toFixed(2).replace('.',','),x=Math.max(need,min);
  const tope=r3(.6*d.b+4+w);
  const cau=d.f==null?null:r3(.6*d.b+.4*d.f),ok=cau!=null&&d.f>=min,n=ok?r3(cau+s):null;let h='';
- if(x<=10)h=`<p>Con tu Bachillerato y tus materias, en los cuatro exámenes obligatorios necesitas una media de</p><b class="big">${f2(x)}</b><p>para llegar a ${f3(c)}, el corte de ${Y.at(-1)}.${need<min?' Es el mínimo para tener acceso a la universidad: tu nota ya llega al corte.':''}</p>`;
- else h=`<p>El corte de ${Y.at(-1)} fue</p><b class="big">${f3(c)}</b><p>${tope<c?`Con tu media de Bachillerato, sacando un 10 en todo llegarías a ${f3(tope)}: por debajo de ese corte. La nota de corte cambia cada año, y quedan la <a href="#espera">lista de espera</a> y los <a href="#traslados">traslados</a>.`:'Con las notas que has puesto en las materias que ponderan no se llega ni con un 10 en los cuatro exámenes obligatorios. Tienes que sacar más en esas materias.'}</p>`;
+ if(x<=10)h=`<p>Con tu Bachillerato y tus materias, en los cuatro exámenes obligatorios habrías necesitado una media de</p><b class="big">${f2(x)}</b><p>para llegar a ${f3(c)}, el corte de ${Y.at(-1)}.${need<min?' Es el mínimo para tener acceso a la universidad: con él ya habrías llegado al corte.':''} El de 2027 puede ser distinto.</p>`;
+ else h=`<p>El corte de ${Y.at(-1)} fue</p><b class="big">${f3(c)}</b><p>${tope<c?`Con tu media de Bachillerato, sacando un 10 en todo llegarías a ${f3(tope)}: por debajo de ese corte. La nota de corte cambia cada año, y quedan la <a href="#espera">lista de espera</a> y los <a href="#traslados">traslados</a>.`:'Con las notas que has puesto en las materias que ponderan no habrías llegado ni con un 10 en los cuatro exámenes obligatorios. Tendrías que sacar más en esas materias.'}</p>`;
  let t='';
- if(n!=null)t+=`<p>Con el ${f2(d.f)} que esperas, tu nota aquí sería <b>${f3(n)}</b>: ${r3(n-c)>=0?`${f3(r3(n-c))} puntos por encima del corte.`:`te faltarían ${f3(r3(c-n))} puntos.`}</p>`;
- if(n!=null&&n<c&&w&&tope>=c){const m=(c-cau)/(w/10);t+=m<=10?`<p>También puedes llegar mejorando las materias que ponderan: con esa misma media, necesitas un <b>${f2(Math.max(5,Math.ceil(m*100-1e-6)/100))}</b> de media en las dos que más pesan en este grado.</p>`:`<p>Solo con las materias que ponderan no llegas, ni con dos dieces: tienes que subir también la media de los cuatro exámenes obligatorios.</p>`}
+ if(n!=null)t+=`<p>Con el ${f2(d.f)} que esperas, tu nota aquí sería <b>${f3(n)}</b>: ${r3(n-c)>=0?`${f3(r3(n-c))} puntos por encima de ese corte.`:`te habrían faltado ${f3(r3(c-n))} puntos.`}</p>`;
+ if(n!=null&&n<c&&w&&tope>=c){const m=(c-cau)/(w/10);t+=m<=10?`<p>También podrías haber llegado con mejores notas en las materias que ponderan: con esa misma media, habrías necesitado un <b>${f2(Math.max(5,Math.ceil(m*100-1e-6)/100))}</b> de media en las dos que más pesan en este grado.</p>`:`<p>Solo con las materias que ponderan no habrías llegado, ni con dos dieces: tendrías que subir también la media de los cuatro exámenes obligatorios.</p>`}
  $('hr').innerHTML=`<div class="meta">${h}</div>${t}<h3>Materias que suman en este grado</h3><p><b>Ponderan 0,2:</b> ${de2.map(esc).join(', ')||'ninguna'}.</p><p><b>Ponderan 0,1:</b> ${de1.map(esc).join(', ')||'ninguna'}.</p>${g[3]?`<p class="note">${{1:'Historia de España / Historia de la Filosofía: solo pondera Historia de la Filosofía.',2:'Lengua extranjera adicional: solo pondera Francés.',3:'La tabla oficial da dos pesos distintos para este doble grado: consúltalo en la UAM.'}[g[3]]}</p>`:''}`}
 function gradosE(i){const l=eR.filter(r=>r.u===$('hu').value).sort((a,b)=>a.t.localeCompare(b.t,'es'));$('ht').innerHTML=l.map(r=>`<option value="${r.i}">${esc(r.t)}</option>`).join('');if(i!=null)$('ht').value=i;meta()}
 function verE(m){modo=m;$('r1').hidden=m!==1;$('r2').hidden=m!==2;for(const i of[1,2]){$('m'+i).className=i===m?'on':'';$('m'+i).setAttribute('aria-pressed',i===m)}m===1?tiro():meta()}
