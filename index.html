@@ -73,7 +73,7 @@ summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--link)}#serie t
 .pag{display:flex;gap:12px;align-items:center;margin-top:16px;flex-wrap:wrap}
 #chart{width:100%;height:330px;display:block}#chart text{fill:var(--ink);font:600 13px "Source Sans 3",sans-serif}
 .key{display:flex;flex-wrap:wrap;gap:8px}.key button{font-size:15px;text-align:left;border-width:2px}
-.steps{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}.steps li{border-top:3px solid var(--blue);padding-top:12px;margin:0}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}.steps li{border-top:3px solid var(--blue);padding-top:12px;margin:0}
 .tl{display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));margin-bottom:14px}.tl>div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line)}.tl b{font:800 22px Archivo,sans-serif}.tl p{margin:0}@media(max-width:600px){.tl>div{grid-template-columns:minmax(0,1fr);gap:4px}}
 .warn{font-weight:600;color:var(--red)}
 .prefs{list-style:none;padding:0;margin:0;max-width:none}.prefs li{margin:0 0 8px}.prefs button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -114,7 +114,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <label for="demanda"><span id="ld"></span><input id="demanda" type="range" min="10" max="80" value="60"></label></div>
 </div></div></header>
 
-<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#milista">Mi lista</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
+<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
 
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
@@ -155,17 +155,6 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div id="hr" aria-live="polite"></div></div>
 </div></div>
 <p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usamos las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>. De ella solo hay resultados de la UPM, la UCM y la UAH: la UAM, la UC3M y la URJC no los publican.</p>
-</section>
-
-<section class="band" id="milista">
-<h2>Mi lista de 12</h2>
-<p>Guarda los grados que te interesan y ponlos en orden: primero el que más quieres, aunque sea difícil. Es un borrador para pensar. <b>No envía nada:</b> la solicitud de verdad se hace en junio, en la preinscripción. La lista se guarda solo en este dispositivo.</p>
-<div class="bar b2 anade"><label for="lu">Universidad<select id="lu"></select></label><label for="lt">Grado<select id="lt"></select></label><button type="button" id="lmas">Añadir a mi lista</button></div>
-<p id="lav" aria-live="polite"></p>
-<ol id="lol" class="lol"></ol>
-<div id="lres" aria-live="polite"></div>
-<div class="dosb" id="lbo"><button type="button" id="lcop">Copiar la lista</button><button type="button" id="lvac">Vaciar la lista</button></div>
-<p class="note" id="lno" style="margin-top:20px">Tu nota sale de lo que has escrito en <a href="#entro">¿Dónde entraría?</a> y se compara con los cortes de julio de 2026. Los de 2027 serán otros, así que es una orientación, no una garantía de plaza. Antes de rellenar la preinscripción, lee <a href="#estrategia">cómo pensar la lista</a>.</p>
 </section>
 
 <section class="band" id="grado">
@@ -304,7 +293,19 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div><h3>Abajo, alguno en el que sea fácil entrar</h3><p>Asegúrate de terminar la lista con algún grado que te guste y en el que sea razonablemente fácil entrar, para no quedarte sin plaza. Puedes ensayarlo en <a href="#milista">Mi lista de 12</a>.</p></div>
 <div><h3>Mira también lo que viene después</h3><p>Ten en cuenta <a href="#bajada">cuánto bajó la nota con la lista de espera</a> en años anteriores y las opciones de <a href="#traslados">traslado de expediente</a> en los cursos siguientes.</p></div>
 </div></section>
-<section class="band">
+<section class="band" id="milista">
+<h2 data-que="Guarda tus grados y ordénalos como en la preinscripción.">Mi lista de 12</h2>
+<p>Guarda los grados que te interesan y ponlos en orden: primero el que más quieres, aunque sea difícil. Es un borrador para pensar. <b>No envía nada:</b> la solicitud de verdad se hace en junio, en la preinscripción. La lista se guarda solo en este dispositivo.</p>
+<div class="bar b2 anade"><label for="lu">Universidad<select id="lu"></select></label><label for="lt">Grado<select id="lt"></select></label><button type="button" id="lmas">Añadir a mi lista</button></div>
+<p id="lav" aria-live="polite"></p>
+<ol id="lol" class="lol"></ol>
+<div id="lres" aria-live="polite"></div>
+<div class="dosb" id="lbo"><button type="button" id="lcop">Copiar la lista</button><button type="button" id="lvac">Vaciar la lista</button></div>
+<p class="note" id="lno" style="margin-top:20px">Tu nota sale de lo que has escrito en <a href="#entro">¿Dónde entraría?</a> y se compara con los cortes de julio de 2026. Los de 2027 serán otros, así que es una orientación, no una garantía de plaza. Antes de rellenar la preinscripción, relee <a href="#estrategia">cómo pensar la lista</a>.</p>
+</section>
+
+<section class="band tint">
+<h2 data-abierta>Los seis pasos de la preinscripción</h2>
 <ol class="steps">
 <li><h3>Regístrate</h3><p>En <a href="https://admdum.ucm.es/admdum">admdum.ucm.es</a>, con un correo personal. La contraseña es nueva: no sirve la de la PAU.</p></li>
 <li><h3>Elige hasta 12 estudios</h3><p>Ponlos en el orden en que de verdad los quieres. Pedir primero un grado difícil no te resta opciones en los siguientes.</p><p id="pruebas"><b>Algunos grados piden además una prueba propia, con otro plazo.</b> En la UPM, INEF tiene una <a href="https://admision.upm.es/grado/pruebasINEF">prueba física</a> (en 2026, inscripción del 5 al 16 de junio) y Diseño de Moda, una <a href="https://admision.upm.es/grado/pruebaCSDMM">entrevista con muestra de trabajos</a> (en 2026, desde el 18 de mayo). Mira en la web de cada universidad si tu grado la tiene.</p></li>
@@ -313,7 +314,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <li><h3>Consulta el resultado</h3><p>Se publica el mismo día en las seis. Como mucho te dan una plaza: la primera de tu lista para la que te llega la nota.</p></li>
 <li><h3>Matricúlate en plazo</h3><p>Cada universidad fija sus fechas. Si no te matriculas, pierdes la plaza, aunque sigas en listas de espera.</p></li>
 </ol></section>
-<section class="band tint"><div class="g2">
+<section class="band"><div class="g2">
 <div><h3>Calendario</h3><p>Las fechas de preinscripción de 2027 aún no se han publicado (consultado el 30 de diciembre de 2026). Estas son las de 2026, como referencia.</p>
 <table class="stack"><thead><tr><th>Trámite en 2026</th><th>Ordinaria</th><th>Extraordinaria</th></tr></thead><tbody>
 <tr><td>Preinscripción</td><td>5 a 26 de junio</td><td>20 a 24 de julio</td></tr>
