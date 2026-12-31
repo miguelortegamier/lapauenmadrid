@@ -1,0 +1,2483 @@
+[
+ {
+  "t": "Gestión y Operaciones del Transporte Aéreo",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Aeronáutica y del Espacio",
+  "dir": "Plaza del Cardenal Cisneros, 3, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Plaza del Cardenal Cisneros, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Aprendes cómo funciona la aviación por dentro: aeropuertos, compañías, navegación y control del tráfico. Mezcla física y técnica del vuelo con economía, derecho y mucho inglés. No se centra en diseñar aviones.",
+  "clave": [
+   "<b>Las que lo definen:</b> Navegación Aérea y Cartografía, Gestión del Tránsito Aéreo, Planificación del Vuelo, Transporte Aéreo y Seguridad Aeronáutica.",
+   "<b>El primer curso:</b> Matemáticas, Física I y II, Estadística, Informática de Gestión y Principios de Economía.",
+   "<b>En tercero eliges itinerario:</b> gestión aeronáutica, control de tráfico aéreo o transporte aéreo, el orientado a piloto."
+  ],
+  "trabajos": [
+   "Operaciones y planificación en aerolíneas.",
+   "Gestión de aeropuertos y servicios aeroportuarios.",
+   "Seguridad y calidad en empresas del sector, y consultoría."
+  ],
+  "ojo": "El título no habilita para ninguna profesión regulada. Para ser piloto o controlador necesitas además la licencia, que se obtiene fuera del grado, en centros concertados y superando sus pruebas. Pregunta cuánto cuesta.",
+  "otros": [
+   [
+    "UAM",
+    "Gestión Aeronáutica",
+    "Más empresa (contabilidad, marketing, finanzas) y menos física."
+   ],
+   [
+    "UPM",
+    "Ingeniería Aeroespacial",
+    "Para quien quiere diseñar y calcular aeronaves. Más matemáticas y más física."
+   ]
+  ],
+  "preguntas": [
+   "¿Me atrae la aviación o solo la idea de volar?",
+   "¿Prefiero organizar operaciones o diseñar aviones?",
+   "¿Me veo trabajando en inglés y, quizá, por turnos?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48096"
+   ],
+   [
+    "Memoria del título",
+    "https://www.etsiae.upm.es/fileadmin/documentos/Estudios/Estudios_Oficiales_de_Grado/GyOTA/Portada/Memoria_Verificacion_aprobada_28_mayo.pdf"
+   ],
+   [
+    "Presentación de la escuela (2020-21)",
+    "https://www.etsiae.upm.es/fileadmin/documentos/Estudiantes/Futuros_alumnos/Jornadas_Puertas_Abiertas/Docs/Grado_GestionyOperaciones_Transporte_Aereo.pdf"
+   ]
+  ],
+  "u": "UPM"
+ },
+ {
+  "t": "Ingeniería Informática",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETS de Ingenieros Informáticos",
+  "dir": "Calle de los Ciruelos, s/n, 28660 Boadilla del Monte",
+  "campus": "Montegancedo",
+  "mapa": "Campus de Montegancedo, Boadilla del Monte",
+  "metro": "Metro Ligero Montepríncipe y autobuses 591, 865, 571, 573 y 566",
+  "va": "Aprendes a diseñar y construir programas y sistemas informáticos, y también la teoría que hay debajo. Hay mucha programación, pero el primer curso es sobre todo matemáticas y lógica.",
+  "clave": [
+   "<b>Las que lo definen:</b> Programación, Algoritmos y Estructuras de Datos, Bases de Datos, Sistemas Operativos, Redes de Computadores, Inteligencia Artificial e Ingeniería del Software.",
+   "<b>El primer curso:</b> Álgebra Lineal, Cálculo, Lógica, Matemática Discreta, Probabilidad y Estadística, y dos asignaturas de Programación.",
+   "<b>Hasta 45 créditos</b> son optativas o prácticas en empresa, desde videojuegos y móviles hasta computación cuántica."
+  ],
+  "trabajos": [
+   "Desarrollo de programas, webs y aplicaciones.",
+   "Administración de sistemas, redes y servicios en la nube.",
+   "Datos, inteligencia artificial y ciberseguridad, a menudo con un máster."
+  ],
+  "ojo": "No hace falta un título concreto para trabajar en informática, así que el grado compite con la FP y con otros estudios. Lo que aporta es la base teórica y poder seguir con un máster o un doctorado.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Software",
+    "Se centra en cómo organizar y construir programas grandes en equipo."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Computadores",
+    "Más cerca de la máquina: hardware, electrónica y sistemas embebidos."
+   ],
+   [
+    "UPM",
+    "Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)",
+    "Más estadística y aprendizaje automático, y menos sistemas."
+   ],
+   [
+    "UPM",
+    "Matemáticas e Informática",
+    "Mucha más matemática. Para quien disfruta con las dos cosas."
+   ]
+  ],
+  "preguntas": [
+   "¿He probado a programar y me ha gustado, aunque se atasque?",
+   "¿Llevo bien las matemáticas abstractas, no solo los cálculos?",
+   "¿Me encaja ir cada día al campus de Montegancedo?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48419"
+   ]
+  ],
+  "u": "UPM",
+  "dobles": [
+   "Ingeniería Informática - Administración y Dirección de Empresas"
+  ]
+ },
+ {
+  "t": "Fundamentos de la Arquitectura",
+  "anos": "5 años (300 créditos), más 1 de máster para ser arquitecto",
+  "escuela": "ETS de Arquitectura",
+  "dir": "Avenida de Juan de Herrera, 4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida de Juan de Herrera, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Aprendes a proyectar edificios y ciudades. Combina el dibujo y la creatividad con la parte técnica: estructuras, construcción, instalaciones y urbanismo.",
+  "clave": [
+   "<b>La que lo define:</b> Proyectos, que aparece en todos los cursos y suma 84 de los 300 créditos.",
+   "<b>El primer curso:</b> Dibujo, Análisis e Ideación, Geometría y Dibujo de Arquitectura, Cálculo, Historia del Arte y de la Arquitectura, y el primer Proyectos.",
+   "<b>La parte técnica:</b> Mecánica Física, tres cursos de Estructuras y de Construcción, Mecánica del Suelo e instalaciones."
+  ],
+  "trabajos": [
+   "Estudios de arquitectura y urbanismo; para firmar proyectos hace falta el máster.",
+   "Empresas constructoras, inmobiliarias y de rehabilitación.",
+   "Interiorismo, diseño, visualización en 3D y función pública."
+  ],
+  "ojo": "Con el grado no eres arquitecto. Para ejercer hace falta además el Máster en Arquitectura, de 60 créditos: en total, unos seis años.",
+  "otros": [
+   [
+    "UPM",
+    "Edificación",
+    "Dirigir y controlar la obra más que proyectarla. Cuatro años."
+   ],
+   [
+    "UPM",
+    "Ingeniería Civil y Territorial (Moncloa)",
+    "Puentes, carreteras y agua. Más cálculo y menos dibujo."
+   ],
+   [
+    "URJC",
+    "Fundamentos de la Arquitectura (Fuenlabrada)",
+    "El mismo título en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta dibujar y rehacer un trabajo muchas veces?",
+   "¿Estoy dispuesto a estudiar unos seis años?",
+   "¿Llevo bien que critiquen mis ideas delante de otros?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios",
+    "https://etsamadrid.aq.upm.es/es/estudios/grado/grado-en-fundamentos-de-la-arquitectura/informacion/planificacion"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09002"
+   ],
+   [
+    "Futuros estudiantes (ETSAM)",
+    "https://etsamadrid.aq.upm.es/es/futuros-estudiantes-del-grado-en-fundamentos-de-la-arquitectura"
+   ]
+  ],
+  "u": "UPM"
+ },
+ {
+  "t": "Biotecnología",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Agronómica, Alimentaria y de Biosistemas",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a usar células, genes y proteínas para resolver problemas de salud, agricultura o industria. Es biología molecular con química, laboratorio y bastante informática.",
+  "clave": [
+   "<b>Las que lo definen:</b> Genética, Microbiología, Ingeniería Genética, Inmunología, Bioinformática y Biorreactores.",
+   "<b>El primer curso:</b> dos asignaturas de Matemáticas, dos de Química, Física, Estadística, Fundamentos de Programación, Biología Celular y Bioquímica Estructural.",
+   "<b>Tres menciones:</b> biotecnología de plantas, computacional y sanitaria."
+  ],
+  "trabajos": [
+   "Investigación en universidades, hospitales y centros públicos, casi siempre con máster y doctorado.",
+   "Empresas farmacéuticas, alimentarias y agrícolas: laboratorio, producción y calidad.",
+   "Análisis de datos biológicos."
+  ],
+  "ojo": "No es una profesión sanitaria: no da acceso a trabajar como médico o enfermero. Si quieres investigar, cuenta con seguir estudiando después del grado.",
+  "otros": [
+   [
+    "UCM",
+    "Biotecnología",
+    "El mismo título en otra universidad."
+   ],
+   [
+    "UAM",
+    "Bioquímica",
+    "Más centrada en entender las moléculas de la vida y menos en aplicarlas en la industria."
+   ],
+   [
+    "UPM",
+    "Ingeniería Biomédica",
+    "Tecnología para la medicina: señales, imágenes y aparatos. Más física y programación."
+   ],
+   [
+    "UCM",
+    "Biología",
+    "Más amplia: también animales, plantas y ecosistemas."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta el trabajo de laboratorio, repetitivo y minucioso?",
+   "¿Me veo haciendo un máster o un doctorado?",
+   "¿Me interesan también las matemáticas y la programación?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47650"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08994"
+   ]
+  ],
+  "u": "UPM"
+ },
+ {
+  "t": "Ciencias de la Actividad Física y del Deporte (INEF)",
+  "anos": "4 años (240 créditos)",
+  "escuela": "Facultad de Ciencias de la Actividad Física y del Deporte (INEF)",
+  "dir": "Calle de Martín Fierro, 7, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle de Martín Fierro, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "aviso": "<b>Hay que superar una prueba física</b>, además de tener nota. En 2026 la inscripción fue del 5 al 16 de junio y las pruebas, del 22 al 26 de junio: ocho ejercicios, con natación y certificado médico. Solo están exentos los deportistas de alto nivel o alto rendimiento.",
+  "va": "Aprendes cómo funciona el cuerpo en movimiento y cómo enseñar, entrenar y organizar deporte. Alterna la práctica de muchos deportes con anatomía, fisiología y psicología.",
+  "clave": [
+   "<b>Las que lo definen:</b> Fisiología del Ejercicio, Biomecánica, Metodología del Entrenamiento Deportivo y Metodología de la Enseñanza.",
+   "<b>El primer curso:</b> Anatomía Funcional, Psicología, Estadística y TIC, y seis asignaturas de deportes, como natación, atletismo o voleibol.",
+   "<b>En cuarto eliges itinerario:</b> docencia, entrenamiento, gestión, salud, o recreación y ocio, con prácticas de 12 créditos."
+  ],
+  "trabajos": [
+   "Profesorado de Educación Física.",
+   "Preparación física, en rendimiento deportivo o en salud.",
+   "Dirección y gestión de actividades y centros deportivos."
+  ],
+  "ojo": "Para dar clase en un instituto hace falta además el máster de profesorado y, en la pública, una oposición. Para ser maestro de Primaria el camino es Magisterio.",
+  "otros": [
+   [
+    "UCM",
+    "Ciencias de la Actividad Física y el Deporte",
+    "El mismo título en otra universidad. También se ofrece en la UAH, la UAM y la URJC."
+   ],
+   [
+    "UCM",
+    "Fisioterapia",
+    "Profesión sanitaria: tratar lesiones, no entrenar."
+   ],
+   [
+    "UCM",
+    "Maestro de Educación Primaria",
+    "Para enseñar a niños de 6 a 12 años, con mención en Educación Física en algunas universidades."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta tanto enseñar y organizar como practicar deporte?",
+   "¿Estoy preparado para la prueba física de junio?",
+   "¿Me interesan la anatomía y la fisiología, no solo la pista?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.inef.upm.es/gsfs/SFS53296"
+   ],
+   [
+    "Prueba física de acceso 2026-27",
+    "https://www.inef.upm.es/gsfs/SFS47296"
+   ],
+   [
+    "Orientación profesional (INEF)",
+    "https://www.inef.upm.es/sfs/INEF/Estudiantes/Estudios/GRADO/PDF%20ASIGN_GRADO/03_orientacion_profesional.pdf"
+   ]
+  ],
+  "u": "UPM"
+ },
+ {
+  "u": "UPM",
+  "t": "Arquitectura Naval / Ingeniería Marítima",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Navales",
+  "dir": "Avenida de la Memoria, 4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida de la Memoria, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Dos grados con una entrada común. En Arquitectura Naval aprendes a diseñar y construir barcos y estructuras marinas; en Ingeniería Marítima, sus motores, su energía y sus sistemas a bordo.",
+  "clave": [
+   "<b>Las que lo definen:</b> Flotabilidad y Estabilidad, Energía y Propulsión, Motores Diésel Marinos, Planta Eléctrica y Vibraciones y Ruidos (en Ingeniería Marítima).",
+   "<b>El primer curso:</b> dos asignaturas de Cálculo y dos de Física, Álgebra, Química, Expresión Gráfica, Informática y una sobre buques y artefactos oceánicos.",
+   "<b>Dos caminos:</b> Arquitectura Naval se centra en estructuras marinas; Ingeniería Marítima, en propulsión y servicios."
+  ],
+  "trabajos": [
+   "Astilleros y oficinas de diseño de barcos.",
+   "Energía en el mar, como la eólica marina.",
+   "Navieras, inspección y mantenimiento."
+  ],
+  "ojo": "Se estudia en Madrid, lejos de la costa, pero buena parte del trabajo está en ciudades con puerto o en el extranjero.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Mecánica",
+    "Máquinas en general, no solo de barcos."
+   ],
+   [
+    "UPM",
+    "Ingeniería Aeroespacial",
+    "También fluidos, estructuras y propulsión, pero para volar."
+   ]
+  ],
+  "preguntas": [
+   "¿Me atraen los barcos y el mar como para trabajar en ello?",
+   "¿Llevo bien la física y el dibujo técnico?",
+   "¿Me iría a vivir a una ciudad con puerto?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS49772"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09035"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETS de Ingenieros Informáticos",
+  "dir": "Calle de los Ciruelos, s/n, 28660 Boadilla del Monte",
+  "campus": "Montegancedo",
+  "mapa": "Campus de Montegancedo, Boadilla del Monte",
+  "metro": "Metro Ligero Montepríncipe y autobuses 591, 865, 571, 573 y 566",
+  "va": "Aprendes a sacar conclusiones de grandes cantidades de datos y a construir sistemas que aprenden solos. Es una mezcla de matemáticas, estadística y programación.",
+  "clave": [
+   "<b>Las que lo definen:</b> Inteligencia Artificial, Aprendizaje Automático I y II, Procesamiento de Lenguaje Natural, Infraestructuras de Big Data y Robótica.",
+   "<b>El primer curso:</b> Álgebra Lineal, dos de Cálculo, dos de Matemática Discreta, Lógica, Probabilidad, Programación y Algoritmos.",
+   "<b>Prácticas:</b> hay 24 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Análisis y ciencia de datos en banca, salud, energía o comercio.",
+   "Desarrollo de sistemas de inteligencia artificial.",
+   "Investigación, con máster o doctorado."
+  ],
+  "ojo": "Es un campo que cambia muy deprisa. Lo que más dura es la base de matemáticas, estadística y programación.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "Más amplia: también sistemas, redes y seguridad."
+   ],
+   [
+    "UPM",
+    "Ingeniería y Sistemas de datos (Campus Moncloa)",
+    "Se centra en cómo se recogen, mueven y procesan los datos."
+   ],
+   [
+    "UPM",
+    "Matemáticas e Informática",
+    "Más matemática y menos aplicación."
+   ],
+   [
+    "UCM",
+    "Ingeniería de Datos e Inteligencia Artificial",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan las matemáticas y la estadística, no solo la IA?",
+   "¿Disfruto programando?",
+   "¿Qué campus me va mejor?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48193"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09073"
+   ]
+  ],
+  "sedes": [
+   {
+    "t": "Ciencia de Datos e Inteligencia Artificial (Campus Sur)",
+    "sede": "Campus Sur",
+    "escuela": "ETSI de Sistemas Informáticos",
+    "dir": "Calle de Alan Turing, s/n, 28031 Madrid",
+    "campus": "Campus Sur",
+    "mapa": "Calle Alan Turing, Madrid",
+    "metro": "Metro Sierra de Guadalupe y autobús"
+   }
+  ],
+  "corto": "Ciencia de Datos e Inteligencia Artificial",
+  "sede": "Campus de Montegancedo"
+ },
+ {
+  "u": "UPM",
+  "t": "Ciencias Agrarias y Bioeconomía",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Agronómica, Alimentaria y de Biosistemas",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a producir alimentos de forma sostenible y a gestionar la economía que hay detrás. Mezcla biología, química y cultivos con empresa y medio ambiente.",
+  "clave": [
+   "<b>Las que lo definen:</b> Bioeconomía Agraria, Ecofisiología y Tecnología de los Cultivos, Edafología (la ciencia del suelo), Genética y Sistemas de Producción Animal.",
+   "<b>El primer curso:</b> Biología, Botánica, Bioquímica, dos de Química, Física, dos de Matemáticas, Geología y Climatología.",
+   "<b>Itinerarios:</b> producción vegetal o producción animal."
+  ],
+  "trabajos": [
+   "Asesoría técnica a explotaciones y cooperativas.",
+   "Empresas de semillas, nutrición o sanidad vegetal.",
+   "Gestión de proyectos agrarios y de sostenibilidad."
+  ],
+  "ojo": "No es una ingeniería: tiene menos cálculo y proyectos, y la UPM no indica que habilite para una profesión regulada.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Agrícola",
+    "Es ingeniería: más física, construcción y proyectos, y sí habilita."
+   ],
+   [
+    "UPM",
+    "Biotecnología",
+    "Más laboratorio y genética."
+   ],
+   [
+    "UCM",
+    "Veterinaria",
+    "Salud de los animales. Es una profesión sanitaria."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa el campo como trabajo?",
+   "¿Me gusta la biología aplicada?",
+   "¿Prefiero las ciencias a la ingeniería?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47649"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08995"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Edificación",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETS de Edificación",
+  "dir": "Avenida de Juan de Herrera, 6, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida de Juan de Herrera, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Aprendes a dirigir una obra: materiales, plazos, costes, seguridad y calidad. Es la carrera del arquitecto técnico, antes llamado aparejador.",
+  "clave": [
+   "<b>Las que lo definen:</b> Materiales de Construcción, Construcción de Estructuras de Hormigón y de Acero, Instalaciones, Resistencia de Materiales y Topografía.",
+   "<b>El primer curso:</b> Dibujo Arquitectónico, Geometría Descriptiva, Matemáticas, Mecánica Física y Materiales, Química y Geología.",
+   "<b>Prácticas en empresa:</b> hay hasta tres asignaturas optativas de 6 créditos."
+  ],
+  "trabajos": [
+   "Dirección de ejecución de obras.",
+   "Control de costes, calidad y seguridad y salud.",
+   "Rehabilitación, mantenimiento y peritaciones."
+  ],
+  "ojo": "Forma para ejercer como arquitecto técnico, una profesión regulada, sin necesidad de máster.",
+  "otros": [
+   [
+    "UPM",
+    "Fundamentos de la Arquitectura",
+    "Proyectar el edificio más que construirlo. Cinco años y máster para ejercer."
+   ],
+   [
+    "UPM",
+    "Ingeniería Civil y Territorial (Moncloa)",
+    "Carreteras, puentes y obras hidráulicas."
+   ],
+   [
+    "UAH",
+    "Arquitectura Técnica y Edificación (Guadalajara)",
+    "La misma profesión en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta más construir que diseñar?",
+   "¿Me veo a pie de obra y coordinando equipos?",
+   "¿Llevo bien el dibujo técnico?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47655"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09004"
+   ]
+  ],
+  "dobles": [
+   "Edificación - Administración y Dirección de Empresas"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Aeroespacial",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Aeronáutica y del Espacio",
+  "dir": "Plaza del Cardenal Cisneros, 3, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Plaza del Cardenal Cisneros, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Aprendes a diseñar, construir y operar aviones, motores, satélites y aeropuertos. Es una ingeniería con mucha matemática y mucha física.",
+  "clave": [
+   "<b>Las que lo definen:</b> Aerodinámica, Propulsión Aeroespacial, Mecánica de Fluidos, Resistencia de Materiales y Vibraciones.",
+   "<b>El primer curso:</b> Álgebra, dos de Cálculo, dos de Física, Química, Programación, Expresión Gráfica y las primeras asignaturas aeroespaciales.",
+   "<b>En cuarto te especializas:</b> vehículos, propulsión, navegación y sistemas, aeropuertos y transporte, o equipos y materiales."
+  ],
+  "trabajos": [
+   "Fabricantes de aviones, motores y satélites.",
+   "Mantenimiento e ingeniería en aerolíneas.",
+   "Aeropuertos y navegación aérea."
+  ],
+  "ojo": "Para ser ingeniero aeronáutico hace falta además el máster. No es la carrera de piloto.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Aeroespaciales",
+    "Más generalista y pensada para seguir con el máster."
+   ],
+   [
+    "UPM",
+    "Gestión y Operaciones del Transporte Aéreo",
+    "Organizar el transporte aéreo, no diseñar aviones."
+   ],
+   [
+    "UC3M",
+    "Ingeniería Aeroespacial (en inglés)",
+    "Un título parecido, en inglés."
+   ],
+   [
+    "URJC",
+    "Ingeniería Aeroespacial (Fuenlabrada)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan de verdad las matemáticas y la física?",
+   "¿Me interesa más diseñar aviones que volarlos?",
+   "¿Aguanto bien un ritmo exigente los primeros años?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS45375"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09015"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Agroambiental",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Agronómica, Alimentaria y de Biosistemas",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a que la agricultura y la ganadería contaminen menos: agua, suelo, residuos y energía. Es una ingeniería que une campo y medio ambiente.",
+  "clave": [
+   "<b>Las que lo definen:</b> Evaluación y Corrección de Impactos Ambientales, Contaminación Química Medioambiental, Gestión de Residuos, Hidráulica e Hidrología Ambiental y Agroenergética.",
+   "<b>El primer curso:</b> Biología, Cálculo, Álgebra, dos de Física, dos de Química, Geología, Climatología, Economía y Expresión Gráfica.",
+   "<b>También:</b> sistemas de información geográfica y proyectos de ingeniería agroambiental."
+  ],
+  "trabajos": [
+   "Consultoría y evaluación de impacto ambiental.",
+   "Gestión de residuos, agua y energías renovables.",
+   "Administraciones públicas y desarrollo rural."
+  ],
+  "ojo": "La UPM indica que da acceso directo al Máster en Ingeniería Agronómica. No indica que el grado habilite por sí solo.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Ambientales",
+    "Medio ambiente en la industria, la obra y la energía."
+   ],
+   [
+    "UPM",
+    "Ingeniería del Medio Natural",
+    "Conservación de espacios y especies."
+   ],
+   [
+    "UAM",
+    "Ciencias Ambientales",
+    "Más ciencia y menos ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Quiero trabajar en medio ambiente desde la ingeniería?",
+   "¿Me interesa el mundo rural?",
+   "¿Llevo bien la química?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47648"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08997"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Agrícola",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Agronómica, Alimentaria y de Biosistemas",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a diseñar y gestionar explotaciones agrícolas y ganaderas: cultivos, riego, maquinaria, construcciones y jardines.",
+  "clave": [
+   "<b>Las que lo definen:</b> Bases y Técnicas de la Producción Vegetal, Edafología, Hidráulica, Protección Vegetal, Nutrición Animal y Geomática.",
+   "<b>El primer curso:</b> dos de Matemáticas, dos de Física, dos de Química, Biología Vegetal, Bioquímica, Expresión Gráfica y un taller de producción de alimentos.",
+   "<b>Itinerarios:</b> explotaciones agropecuarias, hortofruticultura y jardinería, o mecanización y construcciones rurales."
+  ],
+  "trabajos": [
+   "Dirección técnica de explotaciones y cooperativas.",
+   "Proyectos de riego, invernaderos y construcciones rurales.",
+   "Jardinería, paisajismo, peritaciones y tasaciones."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Agrícola. Da acceso directo al Máster en Ingeniería Agronómica.",
+  "otros": [
+   [
+    "UPM",
+    "Ciencias Agrarias y Bioeconomía",
+    "Más biología y economía, y menos ingeniería."
+   ],
+   [
+    "UPM",
+    "Ingeniería Alimentaria",
+    "Lo que pasa con el alimento después de la cosecha."
+   ],
+   [
+    "URJC",
+    "Paisajismo (Fuenlabrada)",
+    "Diseño de jardines y paisaje."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta el campo y trabajar al aire libre?",
+   "¿Me interesan tanto la biología como la técnica?",
+   "¿Me iría a trabajar fuera de una gran ciudad?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48075"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08996"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Alimentaria",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Agronómica, Alimentaria y de Biosistemas",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes cómo se fabrican, conservan y controlan los alimentos, desde la materia prima hasta la tienda.",
+  "clave": [
+   "<b>Las que lo definen:</b> Operaciones Unitarias, Bioquímica, y procesos de la industria cárnica, láctea, enológica y de cereales.",
+   "<b>El primer curso:</b> dos de Matemáticas, dos de Física, dos de Química, Biología, Expresión Gráfica, Nutrición Humana y un taller de procesado de alimentos.",
+   "<b>La parte de ingeniería:</b> instalaciones eléctricas, automatización, elementos de edificación y proyectos."
+  ],
+  "trabajos": [
+   "Producción y calidad en fábricas de alimentación y bebidas.",
+   "Desarrollo de productos nuevos.",
+   "Seguridad alimentaria y diseño de instalaciones."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Agrícola, especialidad de Industrias Agrarias y Alimentarias. No es la carrera de dietista.",
+  "otros": [
+   [
+    "UCM",
+    "Ciencia y Tecnología de los Alimentos",
+    "Más laboratorio y menos ingeniería."
+   ],
+   [
+    "UCM",
+    "Nutrición Humana y Dietética",
+    "Alimentación y salud de las personas. Profesión sanitaria."
+   ],
+   [
+    "UPM",
+    "Ingeniería Agrícola",
+    "La producción en el campo, antes de la fábrica."
+   ]
+  ],
+  "preguntas": [
+   "¿Me atrae cómo se fabrica la comida, más que cocinarla?",
+   "¿Llevo bien la química?",
+   "¿Me veo trabajando en una fábrica?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47651"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08998"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Biomédica",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Telecomunicación",
+  "dir": "Avenida Complutense, 30, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Complutense, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a crear tecnología para la medicina: imágenes, sensores, prótesis y programas que ayudan a diagnosticar.",
+  "clave": [
+   "<b>Las que lo definen:</b> Señales Biomédicas, Imágenes Biomédicas, Biomateriales, Bioinstrumentación, Biomecánica y Fisiopatología Humana.",
+   "<b>El primer curso:</b> Álgebra, dos de Cálculo, dos de Física, Química, Estadística, Programación, Biología Celular y Bioquímica.",
+   "<b>Itinerarios:</b> bioinstrumentación, biomateriales y biomecánica; ingeniería de datos y salud digital; o imágenes biomédicas."
+  ],
+  "trabajos": [
+   "Empresas de tecnología sanitaria y productos médicos.",
+   "Ingeniería clínica en hospitales.",
+   "Investigación, normalmente con máster y doctorado."
+  ],
+  "ojo": "No es una profesión sanitaria: no tratas pacientes. La UPM no indica que habilite para una profesión regulada.",
+  "otros": [
+   [
+    "UPM",
+    "Biotecnología",
+    "Células y genes en lugar de aparatos e imágenes."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Tecnologías de Telecomunicación",
+    "Señales y electrónica, sin la parte médica."
+   ],
+   [
+    "UC3M",
+    "Ingeniería Biomédica (en inglés)",
+    "Un título parecido, en inglés."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa la medicina, pero desde la técnica?",
+   "¿Llevo bien las matemáticas y la programación?",
+   "¿Cuento con hacer un máster?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47644"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09087"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Civil y Territorial (Moncloa)",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Caminos, Canales y Puertos",
+  "dir": "Calle del Profesor Aranguren, 3, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle del Profesor Aranguren, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a proyectar y construir carreteras, puentes, presas, puertos y redes de agua, y a ordenar el territorio.",
+  "clave": [
+   "<b>Las que lo definen:</b> Cálculo de Estructuras, Hormigón y Estructuras Metálicas, Geotecnia, Hidráulica e Hidrología y Procedimientos de Construcción.",
+   "<b>El primer curso:</b> dos de Cálculo, Álgebra, Física, Estadística, Informática, Expresión Gráfica, Diseño Gráfico, Química de Materiales y Empresa.",
+   "<b>En cuarto te especializas:</b> construcciones civiles, transportes y servicios urbanos, o hidrología."
+  ],
+  "trabajos": [
+   "Constructoras e ingenierías de infraestructuras.",
+   "Gestión del agua, carreteras y ferrocarriles.",
+   "Administraciones públicas, por oposición."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico de Obras Públicas. Para ser ingeniero de caminos hace falta además el máster.",
+  "otros": [
+   [
+    "UPM",
+    "Edificación",
+    "Edificios en lugar de grandes infraestructuras."
+   ],
+   [
+    "UPM",
+    "Fundamentos de la Arquitectura",
+    "Más diseño y menos cálculo."
+   ],
+   [
+    "UPM",
+    "Ingeniería Geomática",
+    "Medir y representar el terreno."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan las grandes obras?",
+   "¿Llevo bien la física y el cálculo?",
+   "¿Me importa viajar o cambiar de ciudad por trabajo?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47629"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09007"
+   ]
+  ],
+  "sedes": [
+   {
+    "t": "Ingeniería Civil y Territorial (Retiro)",
+    "sede": "Retiro",
+    "escuela": "Edificio Retiro de la ETSI de Caminos",
+    "dir": "Calle de Alfonso XII, 3 y 5, 28014 Madrid",
+    "campus": "Madrid Ciudad",
+    "mapa": "Calle de Alfonso XII, 3, Madrid",
+    "metro": "Metro Atocha"
+   }
+  ],
+  "dobles": [
+   "Ingeniería Civil y Territorial - Administración y Dirección de Empresas"
+  ],
+  "corto": "Ingeniería Civil y Territorial",
+  "sede": "Moncloa"
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Electrónica Industrial y Automática",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Diseño Industrial",
+  "dir": "Ronda de Valencia, 3, 28012 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Ronda de Valencia, Madrid",
+  "metro": "Metro Embajadores",
+  "va": "Aprendes a diseñar los circuitos, sensores y robots que hacen funcionar solas las máquinas y las fábricas.",
+  "clave": [
+   "<b>Las que lo definen:</b> Electrónica Analógica, Electrónica Digital y Microprocesadores, Automatización Industrial, Regulación Automática y Robótica.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Ampliación de Matemáticas, dos de Física, Química, Estadística, Informática y Expresión Gráfica.",
+   "<b>Prácticas en empresa:</b> pueden cubrir los 18 créditos optativos de cuarto."
+  ],
+  "trabajos": [
+   "Automatización de fábricas y robótica.",
+   "Diseño de equipos electrónicos.",
+   "Mantenimiento y control en energía, transporte o medicina."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Industrial, especialidad en Electrónica.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Eléctrica",
+    "Producir y transportar la energía eléctrica."
+   ],
+   [
+    "UPM",
+    "Ingeniería Mecánica",
+    "Las piezas y máquinas, no su control."
+   ],
+   [
+    "UC3M",
+    "Ingeniería Robótica (en inglés)",
+    "Centrada en robots."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta montar circuitos o programar aparatos?",
+   "¿Llevo bien la física, sobre todo la electricidad?",
+   "¿Me veo en la industria?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS49238"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09033"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería Eléctrica - Ingeniería Electrónica Industrial y Automática"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Eléctrica",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Diseño Industrial",
+  "dir": "Ronda de Valencia, 3, 28012 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Ronda de Valencia, Madrid",
+  "metro": "Metro Embajadores",
+  "va": "Aprendes cómo se produce, transporta y usa la electricidad: centrales, líneas, motores y energías renovables.",
+  "clave": [
+   "<b>Las que lo definen:</b> Teoría de Circuitos, Máquinas Eléctricas, Líneas de Alta Tensión, Diseño de Centrales Eléctricas, Protecciones y Energías Renovables.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Ampliación de Matemáticas, dos de Física, Química, Estadística, Informática y Expresión Gráfica.",
+   "<b>Prácticas en empresa:</b> pueden cubrir los 18 créditos optativos de cuarto."
+  ],
+  "trabajos": [
+   "Empresas eléctricas y de energías renovables.",
+   "Diseño de instalaciones y subestaciones.",
+   "Vehículo eléctrico, ferrocarril y mantenimiento."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Industrial, especialidad en Electricidad: puede firmar proyectos eléctricos.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería de la Energía",
+    "Todas las fuentes de energía, no solo la electricidad."
+   ],
+   [
+    "UPM",
+    "Ingeniería Electrónica Industrial y Automática",
+    "Circuitos pequeños y control de máquinas."
+   ],
+   [
+    "UC3M",
+    "Ingeniería Eléctrica (español o bilingüe)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa el cambio hacia las energías renovables?",
+   "¿Se me da bien la electricidad en Física?",
+   "¿Prefiero lo práctico a lo muy teórico?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS49239"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09032"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería Eléctrica - Ingeniería Electrónica Industrial y Automática"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Forestal",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Montes, Forestal y del Medio Natural",
+  "dir": "Calle de José Antonio Novais, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle José Antonio Novais, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a gestionar montes y bosques, a prevenir incendios y a aprovechar la madera y otros productos sin agotarlos.",
+  "clave": [
+   "<b>Las que lo definen:</b> Botánica Forestal, Ecología, Dasometría (medir el bosque), Zoología y Entomología Forestal, Hidráulica y Maquinaria Forestal.",
+   "<b>El primer curso:</b> dos de Física, Matemáticas, Química, Botánica Forestal, Climatología, Geología y Edafología y Expresión Gráfica.",
+   "<b>Itinerarios:</b> gestión forestal o industrias forestales."
+  ],
+  "trabajos": [
+   "Gestión de montes y prevención de incendios.",
+   "Industria de la madera, el papel y la biomasa.",
+   "Administraciones públicas, por oposición."
+  ],
+  "ojo": "La UPM habla de atribuciones profesionales según la especialidad que elijas. Pregunta a la escuela cuáles son en cada caso.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Medio Natural",
+    "Más conservación y menos aprovechamiento."
+   ],
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Ambientales",
+    "Medio ambiente en la industria y la obra."
+   ],
+   [
+    "UAM",
+    "Ciencias Ambientales",
+    "Más ciencia y menos ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Quiero trabajar en el monte parte del tiempo?",
+   "¿Me interesan las plantas y los animales, y también las máquinas?",
+   "¿Me iría a vivir fuera de Madrid?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS49561"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08976"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Geomática",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI en Topografía, Geodesia y Cartografía",
+  "dir": "Calle de Mercator, 2, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Mercator, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a medir y representar la Tierra con satélites, drones, láser y mapas digitales.",
+  "clave": [
+   "<b>Las que lo definen:</b> Topografía, Geodesia, Fotogrametría, Teledetección, Sistemas de Información Geográfica y Cartografía.",
+   "<b>El primer curso:</b> Cálculo, Álgebra y Geometría, dos de Física, Estadística, Programación, Bases de Datos, Cartografía y Topografía.",
+   "<b>Prácticas:</b> hay 18 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Medición y control de obras.",
+   "Mapas digitales, drones y teledetección.",
+   "Catastro, urbanismo y peritaciones."
+  ],
+  "ojo": "La UPM indica que es un grado con atribuciones profesionales. Es un campo poco conocido, así que conviene informarse antes de descartarlo.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería de las Tecnologías de la Información Geoespacial",
+    "Más informática y menos medir en el terreno."
+   ],
+   [
+    "UPM",
+    "Ingeniería Civil y Territorial (Moncloa)",
+    "Construir sobre el terreno, no solo medirlo."
+   ],
+   [
+    "UCM",
+    "Geografía y Ordenación del Territorio",
+    "El territorio desde las ciencias sociales."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan los mapas y la tecnología?",
+   "¿Me apetece combinar campo y ordenador?",
+   "¿Llevo bien las matemáticas y la geometría?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47646"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09089"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería Geomática e Ingeniería de las Tecnologías de la Información Geoespacial (Campus Sur)"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Mecánica",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Diseño Industrial",
+  "dir": "Ronda de Valencia, 3, 28012 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Ronda de Valencia, Madrid",
+  "metro": "Metro Embajadores",
+  "va": "Aprendes a diseñar, calcular y fabricar máquinas, piezas e instalaciones. Es una de las ingenierías más amplias.",
+  "clave": [
+   "<b>Las que lo definen:</b> Diseño de Máquinas, Resistencia de Materiales, Tecnologías de Fabricación, Ingeniería Térmica, Teoría de Máquinas y Mecánica de Fluidos.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Ampliación de Matemáticas, dos de Física, Mecánica, Química, Estadística, Informática y Expresión Gráfica.",
+   "<b>Itinerarios:</b> construcción de maquinaria y fabricación, o construcciones e instalaciones industriales."
+  ],
+  "trabajos": [
+   "Automoción, ferrocarril y maquinaria.",
+   "Climatización, instalaciones y proyectos.",
+   "Producción, calidad y mantenimiento en fábricas."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Industrial, especialidad en Mecánica.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Industriales",
+    "Más generalista y pensada para seguir con el máster."
+   ],
+   [
+    "UPM",
+    "Ingeniería en Diseño Industrial y Desarrollo de Producto",
+    "Más diseño y menos cálculo."
+   ],
+   [
+    "UPM",
+    "Ingeniería Electrónica Industrial y Automática",
+    "El control de las máquinas."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta saber cómo funcionan las cosas por dentro?",
+   "¿Llevo bien la física y el dibujo técnico?",
+   "¿Quiero poder ejercer sin hacer un máster?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS49240"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09034"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería en Diseño Industrial y Desarrollo de Producto - Ingeniería Mecánica"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Química (Castellana)",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Industriales",
+  "dir": "Calle de José Gutiérrez Abascal, 2, 28006 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Calle de José Gutiérrez Abascal, Madrid",
+  "metro": "Metro Gregorio Marañón o Nuevos Ministerios",
+  "va": "Aprendes a pasar una reacción del laboratorio a una fábrica: combustibles, plásticos, medicamentos, agua limpia.",
+  "clave": [
+   "<b>Las que lo definen:</b> balances de materia y energía, operaciones de separación, reactores, y control y simulación de procesos.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Física General, Fundamentos de Programación y Química.",
+   "<b>También:</b> Termodinámica, Mecánica de Fluidos, Química Orgánica y Química Analítica."
+  ],
+  "trabajos": [
+   "Industria química, farmacéutica y energética.",
+   "Tratamiento de aguas y medio ambiente.",
+   "Ingenierías de procesos, calidad y seguridad."
+  ],
+  "ojo": "Habilita para ejercer como Ingeniero Técnico Industrial, especialidad en Química Industrial. Tiene más matemáticas y física que química de laboratorio.",
+  "otros": [
+   [
+    "UCM",
+    "Química",
+    "Laboratorio y moléculas más que fábricas."
+   ],
+   [
+    "UCM",
+    "Ingeniería Química",
+    "El mismo título en otra universidad."
+   ],
+   [
+    "UPM",
+    "Ingeniería de la Energía",
+    "Procesos para obtener energía."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta la química, pero también la física y las matemáticas?",
+   "¿Me veo en una planta industrial?",
+   "¿Qué sede me va mejor?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47632"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09028"
+   ],
+   [
+    "Plan de estudios de Embajadores",
+    "https://www.upm.es/gsfs/SFS49241"
+   ]
+  ],
+  "sedes": [
+   {
+    "t": "Ingeniería Química (Embajadores)",
+    "sede": "Embajadores",
+    "escuela": "ETSI y Diseño Industrial",
+    "dir": "Ronda de Valencia, 3, 28012 Madrid",
+    "campus": "Madrid Ciudad",
+    "mapa": "Ronda de Valencia, Madrid",
+    "metro": "Metro Embajadores"
+   }
+  ],
+  "corto": "Ingeniería Química",
+  "sede": "Castellana"
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Computadores",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Sistemas Informáticos",
+  "dir": "Calle de Alan Turing, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Alan Turing, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes cómo están hechos los ordenadores y a programar cerca de la máquina: procesadores, sistemas empotrados, redes y robots.",
+  "clave": [
+   "<b>Las que lo definen:</b> Arquitectura de Computadores, Sistemas Empotrados, Sistemas de Tiempo Real, Hardware Reconfigurable, Redes y Robótica.",
+   "<b>El primer curso:</b> Análisis Matemático, Álgebra, Lógica y Matemática Discreta, Programación, Estructura de Datos y Fundamentos Físicos.",
+   "<b>Prácticas:</b> hay 27 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Sistemas dentro de coches, aviones o electrodomésticos.",
+   "Diseño de hardware y redes.",
+   "Seguridad informática y administración de sistemas."
+  ],
+  "ojo": "La informática no exige un título concreto para trabajar. Este grado te da un perfil menos habitual, entre la informática y la electrónica.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Software",
+    "Programas y equipos de desarrollo, lejos del hardware."
+   ],
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "Más amplia y más teórica."
+   ],
+   [
+    "UPM",
+    "Ingeniería Electrónica de Comunicaciones",
+    "Más electrónica y menos informática."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta programar aparatos, no solo pantallas?",
+   "¿Me interesa cómo funciona un procesador?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47706"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09076"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Materiales",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Caminos, Canales y Puertos",
+  "dir": "Calle del Profesor Aranguren, 3, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle del Profesor Aranguren, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes por qué cada material es como es y a crear otros mejores: metales, cerámicas, plásticos, nanomateriales y materiales para implantes.",
+  "clave": [
+   "<b>Las que lo definen:</b> Estructura de Materiales, Materiales Metálicos, Cerámicos y Poliméricos, Comportamiento Mecánico, Nanotecnología e Ingeniería de Superficies.",
+   "<b>El primer curso:</b> Matemáticas, Mecánica, Electricidad y Magnetismo, Fundamentos Químicos, Termodinámica, Biología y dos de Estructura de Materiales.",
+   "<b>El tercer curso es en inglés.</b> Itinerarios: materiales estructurales, funcionales o para las ciencias de la vida."
+  ],
+  "trabajos": [
+   "Industria aeronáutica, del automóvil y de la energía.",
+   "Laboratorios de ensayo y control de calidad.",
+   "Investigación en nuevos materiales, con máster o doctorado."
+  ],
+  "ojo": "La UPM no indica que habilite para una profesión regulada. Es un grado con mucha física y química.",
+  "otros": [
+   [
+    "UCM",
+    "Ingeniería de Materiales",
+    "Un título parecido en otra universidad."
+   ],
+   [
+    "UCM",
+    "Física",
+    "Más teórica y más amplia."
+   ],
+   [
+    "UPM",
+    "Ingeniería Química (Castellana)",
+    "Procesos de fabricación más que materiales."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan la física y la química a la vez?",
+   "¿Me atrae el laboratorio?",
+   "¿Puedo seguir un curso entero en inglés?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47631"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09018"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Organización",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Industriales",
+  "dir": "Calle de José Gutiérrez Abascal, 2, 28006 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Calle de José Gutiérrez Abascal, Madrid",
+  "metro": "Metro Gregorio Marañón o Nuevos Ministerios",
+  "va": "Aprendes a hacer que una empresa funcione mejor: procesos, logística, costes y personas, con base de ingeniería.",
+  "clave": [
+   "<b>Las que lo definen:</b> Organización de Sistemas Productivos, Métodos de Ayuda a la Decisión, Análisis de Costes, Análisis Económico-Financiero y Diseño de Experimentos.",
+   "<b>El primer curso:</b> empieza con dos de Matemáticas, Física, Química y Fundamentos de Programación.",
+   "<b>La parte técnica:</b> Termodinámica, Electrotecnia, Resistencia de Materiales, Mecánica de Fluidos y Electrónica."
+  ],
+  "trabajos": [
+   "Producción, logística y compras.",
+   "Consultoría y mejora de procesos.",
+   "Análisis de datos y gestión de proyectos."
+  ],
+  "ojo": "La UPM no indica que habilite para una profesión regulada. Si quieres firmar proyectos técnicos, mira las otras ingenierías industriales.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Industriales",
+    "Más técnica, y con la organización como una especialidad."
+   ],
+   [
+    "URJC",
+    "Ingeniería en Organización Industrial (Móstoles)",
+    "Un título parecido en otra universidad."
+   ],
+   [
+    "UC3M",
+    "Administración de Empresas (español o inglés)",
+    "La empresa sin la parte de ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta organizar y mejorar cómo se hacen las cosas?",
+   "¿Quiero ingeniería, pero orientada a la empresa?",
+   "¿Llevo bien las matemáticas y la estadística?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47634"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09025"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Sonido e Imagen",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Sistemas de Telecomunicación",
+  "dir": "Calle de Nikola Tesla, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Nikola Tesla, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes la tecnología del audio y el vídeo: acústica, micrófonos, sonido digital, cámaras y televisión.",
+  "clave": [
+   "<b>Las que lo definen:</b> Fundamentos de Sonido e Imagen, Procesado Digital de Señal, Señales y Sistemas, Electrónica y Propagación de Ondas.",
+   "<b>El primer curso:</b> Cálculo, Álgebra Lineal, Análisis de Circuitos, Programación e Introducción a las Telecomunicaciones.",
+   "<b>Los dos primeros cursos son comunes</b> a todos los grados de la escuela. La especialidad llega en tercero y cuarto."
+  ],
+  "trabajos": [
+   "Acústica de edificios y control del ruido.",
+   "Sonido e imagen en televisión, cine y espectáculos.",
+   "Audio y vídeo digital en empresas de tecnología."
+  ],
+  "ojo": "Es una ingeniería de telecomunicación, no una carrera de producción audiovisual: hay muchas matemáticas y electrónica.",
+  "otros": [
+   [
+    "UC3M",
+    "Ingeniería de Sonido e Imagen (español o bilingüe)",
+    "Un título parecido en otra universidad."
+   ],
+   [
+    "UCM",
+    "Comunicación Audiovisual",
+    "Contar historias con imágenes, no la técnica que hay detrás."
+   ],
+   [
+    "UPM",
+    "Ingeniería Telemática",
+    "Redes e internet, con los dos primeros cursos iguales."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa cómo funciona el sonido, además de la música?",
+   "¿Llevo bien las matemáticas y la física?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS50392"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09083"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Tecnologías de Telecomunicación",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Telecomunicación",
+  "dir": "Avenida Complutense, 30, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Complutense, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes todo lo que hace posible comunicarse a distancia: móviles, internet, satélites, electrónica y señales.",
+  "clave": [
+   "<b>Las que lo definen:</b> Señales, Campos y Ondas, Electrónica, Redes, Comunicaciones Ópticas, Sistemas de Telecomunicación y Sistemas Digitales.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Análisis Vectorial, dos de Física, Circuitos, Programación y Empresa.",
+   "<b>En cuarto eliges mención:</b> sistemas de telecomunicación, telemática, sistemas electrónicos, o sonido e imagen."
+  ],
+  "trabajos": [
+   "Operadoras, fabricantes y empresas de satélites.",
+   "Desarrollo de programas, datos y ciberseguridad.",
+   "Electrónica, consultoría e investigación."
+  ],
+  "ojo": "Da acceso a la profesión de Ingeniero Técnico de Telecomunicación, según la mención. Para ser ingeniero de telecomunicación hace falta además el máster.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería y Sistemas de datos (Campus Moncloa)",
+    "En la misma escuela, centrada en los datos."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Sistemas de Telecomunicación",
+    "Especializada desde tercero, en el Campus Sur."
+   ],
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "Programas y sistemas, sin ondas ni electrónica."
+   ],
+   [
+    "UC3M",
+    "Ingeniería en Tecnologías de Telecomunicación (español o bilingüe)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan las matemáticas y la física de ondas?",
+   "¿Quiero una ingeniería amplia y decidir la especialidad después?",
+   "¿Pienso seguir con el máster?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS44803"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09088"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de la Energía",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Minas y Energía",
+  "dir": "Calle de Ríos Rosas, 21, 28003 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Calle de Ríos Rosas, Madrid",
+  "metro": "Metro Ríos Rosas",
+  "va": "Aprendes de dónde sale la energía y cómo se transforma, reparte y ahorra: solar, eólica, nuclear, combustibles y electricidad.",
+  "clave": [
+   "<b>Las que lo definen:</b> Termodinámica, Máquinas Térmicas, Transferencia de Calor, Energías Renovables, Energía Nuclear y Centrales de Generación.",
+   "<b>El primer curso:</b> Álgebra, dos de Cálculo, dos de Física, dos de Química, Estadística, Informática y Programación y Expresión Gráfica.",
+   "<b>Dos itinerarios:</b> gestión y aprovechamiento energético, en Minas, o tecnologías energéticas, en Industriales. Los dos primeros años son comunes, en Minas."
+  ],
+  "trabajos": [
+   "Energías renovables y empresas eléctricas.",
+   "Eficiencia energética en edificios e industria.",
+   "Consultoría y mercados de energía."
+  ],
+  "ojo": "La UPM no indica que habilite para una profesión regulada. El itinerario decide en qué escuela terminas la carrera.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Eléctrica",
+    "Solo electricidad, y con habilitación."
+   ],
+   [
+    "UC3M",
+    "Ingeniería de la Energía (en inglés)",
+    "Un título parecido, en inglés."
+   ],
+   [
+    "URJC",
+    "Ingeniería de la Energía (Móstoles)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa el cambio climático desde la técnica?",
+   "¿Llevo bien la física y la química?",
+   "¿Qué itinerario me atrae más?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47637"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09024"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería del Medio Natural",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Montes, Forestal y del Medio Natural",
+  "dir": "Calle de José Antonio Novais, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle José Antonio Novais, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a proteger ríos, bosques, especies y espacios naturales, y a corregir el daño que causan las obras.",
+  "clave": [
+   "<b>Las que lo definen:</b> Ecología, Biología de la Conservación, Gestión de Espacios y de Especies Protegidas, Recursos Hídricos y Seguimiento Ambiental de Obras.",
+   "<b>El primer curso:</b> dos de Matemáticas, dos de Física, Química, Estadística, Botánica, Zoología, Climatología y Expresión Gráfica.",
+   "<b>Itinerarios:</b> conservación y gestión del territorio, o prevención y corrección de impactos."
+  ],
+  "trabajos": [
+   "Parques y espacios protegidos.",
+   "Consultoría y vigilancia ambiental de obras.",
+   "Administraciones públicas, educación ambiental y ONG."
+  ],
+  "ojo": "La UPM no indica que habilite para una profesión regulada. Muchos puestos en espacios naturales son públicos y se consiguen por oposición.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Forestal",
+    "Más gestión del monte y sus productos."
+   ],
+   [
+    "UCM",
+    "Biología",
+    "Más ciencia y más laboratorio."
+   ],
+   [
+    "UAM",
+    "Ciencias Ambientales",
+    "Medio ambiente sin la parte de ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta la naturaleza y también la parte técnica?",
+   "¿Me veo en el campo y haciendo informes?",
+   "¿Contaría con preparar una oposición?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48219"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON08977"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería en Tecnología Minera / Ing. Geológica / Ing. Mineralúrgica y Metalúrgica de las Materias Primas / Ing. en Recursos Energéticos, Combustibles y Explosivos",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Minas y Energía",
+  "dir": "Calle de Ríos Rosas, 21, 28003 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Calle de Ríos Rosas, Madrid",
+  "metro": "Metro Ríos Rosas",
+  "va": "Cuatro grados con una entrada común sobre lo que se saca de la tierra: minas, geología, metales y materias primas, y recursos energéticos.",
+  "clave": [
+   "<b>Las que lo definen:</b> en Recursos Energéticos, Mecánica de Rocas y Suelos, Refino, Energía Nuclear, Centrales Convencionales y Renovables e Ingeniería de Explosivos.",
+   "<b>El primer curso:</b> Álgebra, dos de Cálculo, dos de Física, dos de Química, Estadística, Informática y Programación y Expresión Gráfica (plan de Recursos Energéticos).",
+   "<b>Prácticas en empresa:</b> 12 créditos obligatorios en Recursos Energéticos."
+  ],
+  "trabajos": [
+   "Minería, canteras y materias primas.",
+   "Túneles, cimentaciones y estudios del terreno.",
+   "Energía, combustibles y reciclaje de metales."
+  ],
+  "ojo": "Recursos Energéticos habilita como Ingeniero Técnico de Minas en esa especialidad. Pregunta a la escuela cómo se elige entre los cuatro grados y qué habilitación tiene cada uno.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería de la Energía",
+    "La energía en general, en la misma escuela."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Materiales",
+    "Los materiales ya obtenidos y cómo mejorarlos."
+   ],
+   [
+    "UCM",
+    "Geología",
+    "La Tierra desde la ciencia, no desde la ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa de dónde salen los metales de un móvil?",
+   "¿Me iría a trabajar fuera de Madrid o de España?",
+   "¿Cuál de los cuatro grados me atrae más?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47639"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09040"
+   ]
+  ],
+  "corto": "Tecnología Minera, Geológica, Mineralúrgica y Recursos Energéticos"
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería y Sistemas de datos (Campus Moncloa)",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Telecomunicación",
+  "dir": "Avenida Complutense, 30, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Complutense, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a recoger, mover, guardar y analizar datos a gran escala, desde los sensores hasta la nube.",
+  "clave": [
+   "<b>Las que lo definen:</b> Programación para Big Data, Aprendizaje Automático, Computación en la Nube, Redes de Sensores y Análisis y Visualización de Datos.",
+   "<b>El primer curso:</b> Álgebra, Cálculo, Programación, Fundamentos de Procesado de Datos e Introducción a la Ingeniería de Datos.",
+   "<b>También:</b> ciberseguridad, marco ético y legal, y modelos de negocio."
+  ],
+  "trabajos": [
+   "Ingeniería de datos y servicios en la nube.",
+   "Internet de las cosas y ciudades inteligentes.",
+   "Datos en salud, banca, transporte o energía."
+  ],
+  "ojo": "Se parece mucho a Ciencia de Datos e Inteligencia Artificial. Aquí pesa más la infraestructura: cómo llegan y se procesan los datos.",
+  "otros": [
+   [
+    "UPM",
+    "Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)",
+    "Más estadística e inteligencia artificial."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Tecnologías de Telecomunicación",
+    "En la misma escuela, con más ondas y electrónica."
+   ],
+   [
+    "UC3M",
+    "Ciencia e Ingeniería de Datos (en inglés)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa construir los sistemas, no solo analizar los datos?",
+   "¿Disfruto programando?",
+   "¿Llevo bien las matemáticas?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48076"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09085"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería y Sistemas de Datos e Ingeniería Telemática (Campus Sur)"
+  ],
+  "corto": "Ingeniería y Sistemas de Datos"
+ },
+ {
+  "u": "UPM",
+  "t": "Matemáticas",
+  "anos": "4 años (240 créditos)",
+  "escuela": "Escuela Politécnica de Enseñanza Superior (clases en la ETSI Agronómica)",
+  "dir": "Avenida Puerta de Hierro, 2-4, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Avenida Puerta de Hierro, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes matemáticas de verdad, con demostraciones, y a usarlas para modelizar problemas de ciencia e ingeniería.",
+  "clave": [
+   "<b>Las que lo definen:</b> Análisis Real y Complejo, Ecuaciones Diferenciales, Topología, Estructuras Algebraicas, Probabilidad, Estadística y Modelización y Simulación.",
+   "<b>El primer curso:</b> Fundamentos de Matemáticas, Álgebra Lineal, Cálculo, Cálculo Numérico, Geometría, Programación y Modelización.",
+   "<b>Cuarto es casi todo optativo:</b> 42 créditos entre optativas y prácticas."
+  ],
+  "trabajos": [
+   "Datos, banca, seguros y consultoría.",
+   "Programación e inteligencia artificial.",
+   "Enseñanza e investigación."
+  ],
+  "ojo": "Para dar clase en un instituto hace falta además el máster de profesorado. Se parece poco a las Matemáticas del Bachillerato: se demuestra más y se calcula menos.",
+  "otros": [
+   [
+    "UPM",
+    "Matemáticas e Informática",
+    "Mitad matemáticas, mitad informática."
+   ],
+   [
+    "UCM",
+    "Matemáticas",
+    "Un título más clásico en otra universidad."
+   ],
+   [
+    "UAM",
+    "Matemáticas",
+    "Un título más clásico en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta entender por qué algo es verdad, no solo resolverlo?",
+   "¿Llevo bien quedarme atascado en un problema?",
+   "¿Prefiero aplicarlas o estudiarlas por sí mismas?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47912"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09095"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Sistemas de Información",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Sistemas Informáticos",
+  "dir": "Calle de Alan Turing, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Alan Turing, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a usar la informática para que una empresa funcione mejor. Es el puente entre la tecnología y la gestión.",
+  "clave": [
+   "<b>Las que lo definen:</b> Fundamentos de Sistemas de Información, Bases de Datos Avanzadas, Minería de Datos, Gestión de Proyectos, y Auditoría y Control de TI.",
+   "<b>El primer curso:</b> Análisis Matemático, Álgebra, Lógica y Matemática Discreta, Programación, Estructura de Datos y Computadores.",
+   "<b>La parte de empresa:</b> desarrollo estratégico, capital humano y gestión de servicios."
+  ],
+  "trabajos": [
+   "Consultoría tecnológica.",
+   "Análisis de negocio y gestión de proyectos.",
+   "Bases de datos y sistemas de gestión de empresas."
+  ],
+  "ojo": "Tiene bastante programación, aunque menos que Software. La informática no exige un título concreto para trabajar.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Software",
+    "Más programación y menos empresa."
+   ],
+   [
+    "UPM",
+    "Tecnologías para la Sociedad de la Información",
+    "Más servicios, redes y nube."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Organización",
+    "La organización de empresas desde la industria."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesan a la vez la empresa y la tecnología?",
+   "¿Me gusta tratar con personas y explicar lo técnico?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47708"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09078"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería en Tecnologías Industriales",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Industriales",
+  "dir": "Calle de José Gutiérrez Abascal, 2, 28006 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Calle de José Gutiérrez Abascal, Madrid",
+  "metro": "Metro Gregorio Marañón o Nuevos Ministerios",
+  "va": "Aprendes un poco de todas las ingenierías industriales: mecánica, electricidad, química, energía, materiales y organización.",
+  "clave": [
+   "<b>Las que lo definen:</b> Termodinámica, Mecánica de Fluidos, Resistencia de Materiales, Máquinas Eléctricas, Electrónica, Automática y Fabricación.",
+   "<b>El primer curso:</b> Álgebra, dos de Cálculo, dos de Física, dos de Química, dos de Dibujo Industrial y Programación.",
+   "<b>Al final eliges especialidad:</b> hay nueve, de automática a organización industrial."
+  ],
+  "trabajos": [
+   "Energía, automoción, aeronáutica y todo tipo de industria.",
+   "Consultoría, finanzas y gestión de proyectos.",
+   "Con el máster, la profesión de ingeniero industrial."
+  ],
+  "ojo": "Es un grado generalista pensado para seguir con el máster. La UPM no indica que el grado habilite por sí solo.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Mecánica",
+    "Más especializada, y habilita sin máster."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Organización",
+    "En la misma escuela, orientada a la empresa."
+   ],
+   [
+    "UC3M",
+    "Ingeniería en Tecnologías Industriales (español o bilingüe)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Quiero una base amplia antes que especializarme?",
+   "¿Cuento con estudiar seis años, con el máster?",
+   "¿Aguanto bien un primer curso exigente?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47635"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09026"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería del Software",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Sistemas Informáticos",
+  "dir": "Calle de Alan Turing, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Alan Turing, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a construir programas grandes que funcionen, se puedan mantener y se entreguen a tiempo, casi siempre en equipo.",
+  "clave": [
+   "<b>Las que lo definen:</b> Programación Orientada a Objetos, Ingeniería de Requisitos y Modelado, Bases de Datos, Verificación y Validación y Calidad del Software.",
+   "<b>El primer curso:</b> Análisis Matemático, Álgebra, Lógica y Matemática Discreta, Programación, Estructura de Datos, Computadores y Seguridad.",
+   "<b>Prácticas:</b> hay 27 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Desarrollo de webs, aplicaciones y videojuegos.",
+   "Pruebas, calidad y seguridad de programas.",
+   "Dirección de equipos y proyectos de software."
+  ],
+  "ojo": "La informática no exige un título concreto para trabajar. Este es el más práctico de los grados de informática de la UPM.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "Más amplia y con más teoría, en Montegancedo."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Computadores",
+    "Más cerca del hardware, en la misma escuela."
+   ],
+   [
+    "UPM",
+    "Sistemas de Información",
+    "Más empresa, en la misma escuela."
+   ],
+   [
+    "UCM",
+    "Ingeniería del Software",
+    "El mismo título en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿He probado a programar y me ha gustado?",
+   "¿Me gusta trabajar en equipo?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47707"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09077"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería en Tecnologías Ambientales",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Montes, Forestal y del Medio Natural",
+  "dir": "Calle de José Antonio Novais, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Calle José Antonio Novais, Madrid",
+  "metro": "Metro Ciudad Universitaria",
+  "va": "Aprendes a limpiar y prevenir la contaminación del agua, el aire y el suelo, y a reducir el impacto de fábricas y obras.",
+  "clave": [
+   "<b>Las que lo definen:</b> Tratamiento de Aguas Residuales, de Efluentes Gaseosos y de Suelos Contaminados, Gestión de Residuos, Ecología Industrial y Evaluación de Impacto Ambiental.",
+   "<b>El primer curso:</b> dos de Matemáticas, dos de Física, Biología, Geología, Química General, Química Ambiental y Expresión Gráfica.",
+   "<b>Menciones:</b> obra civil, transporte y urbanismo; recuperación de recursos renovables; o generación de energía y actividad industrial."
+  ],
+  "trabajos": [
+   "Tratamiento de aguas y residuos.",
+   "Consultoría, auditoría y riesgos ambientales.",
+   "Departamentos de medio ambiente de empresas."
+  ],
+  "ojo": "La UPM no indica que habilite para una profesión regulada. Es una ingeniería: tiene más técnica que campo.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Medio Natural",
+    "Más naturaleza y conservación, en la misma escuela."
+   ],
+   [
+    "UPM",
+    "Ingeniería Agroambiental",
+    "Medio ambiente en la agricultura y la ganadería."
+   ],
+   [
+    "URJC",
+    "Ingeniería Ambiental (Móstoles)",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa más la solución técnica que el activismo?",
+   "¿Llevo bien la química?",
+   "¿Me veo trabajando con empresas e industrias?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48218"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09001"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Matemáticas e Informática",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETS de Ingenieros Informáticos",
+  "dir": "Calle de los Ciruelos, s/n, 28660 Boadilla del Monte",
+  "campus": "Montegancedo",
+  "mapa": "Campus de Montegancedo, Boadilla del Monte",
+  "metro": "Metro Ligero Montepríncipe y autobuses 591, 865, 571, 573 y 566",
+  "va": "Aprendes a la vez matemáticas de verdad y programación, para resolver problemas complicados con las dos.",
+  "clave": [
+   "<b>Las que lo definen:</b> Estructuras Algebraicas, Ecuaciones Diferenciales, Topología, Inteligencia Artificial, Bases de Datos, Sistemas Operativos e Ingeniería del Software.",
+   "<b>El primer curso:</b> Álgebra Lineal, dos de Cálculo, dos de Matemática Discreta, Lógica, Probabilidad, dos de Programación y Redes.",
+   "<b>Prácticas:</b> en cuarto hay 30 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Inteligencia artificial y ciencia de datos.",
+   "Banca, seguros y consultoría.",
+   "Desarrollo de software e investigación."
+  ],
+  "ojo": "Es un solo grado de cuatro años, no un doble grado: toca las dos materias, pero no equivale a los dos títulos.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "En la misma escuela, con menos matemáticas."
+   ],
+   [
+    "UPM",
+    "Matemáticas",
+    "Más matemáticas y menos informática."
+   ],
+   [
+    "UPM",
+    "Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)",
+    "Más aplicada a los datos, en la misma escuela."
+   ],
+   [
+    "UC3M",
+    "Matemáticas y Computación (en inglés)",
+    "Un título parecido, en inglés."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan las dos cosas de verdad?",
+   "¿Llevo bien las demostraciones, no solo los cálculos?",
+   "¿Me encaja ir a Montegancedo?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS45290"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09072"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de las Tecnologías de la Información Geoespacial",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI en Topografía, Geodesia y Cartografía",
+  "dir": "Calle de Mercator, 2, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Mercator, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a crear los mapas digitales, las bases de datos y las aplicaciones que usan la posición, como un navegador.",
+  "clave": [
+   "<b>Las que lo definen:</b> Bases de Datos Espaciales, Sistemas de Información Geográfica, Teledetección, Programación de Servicios Web y Big Data Geoespacial.",
+   "<b>El primer curso:</b> Cálculo, Álgebra y Geometría, dos de Física, Estadística, Programación, Bases de Datos, Cartografía y Topografía.",
+   "<b>Prácticas:</b> hay 12 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Aplicaciones con mapas y navegación.",
+   "Análisis de imágenes de satélite y de drones.",
+   "Ciudades inteligentes, logística y medio ambiente."
+  ],
+  "ojo": "Es un campo poco conocido. La UPM no indica que habilite para una profesión regulada, al contrario que Ingeniería Geomática.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Geomática",
+    "Más medir en el terreno, con el primer curso casi igual."
+   ],
+   [
+    "UPM",
+    "Ingeniería del Software",
+    "Programación en general, sin mapas."
+   ],
+   [
+    "UAM",
+    "Geografía, Geotecnologías y Sostenibilidad Territorial",
+    "Los mapas desde las ciencias sociales."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan los mapas y programar?",
+   "¿Prefiero el ordenador al trabajo de campo?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47647"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09091"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería Geomática e Ingeniería de las Tecnologías de la Información Geoespacial (Campus Sur)"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería en Tecnologías Aeroespaciales",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI Aeronáutica y del Espacio",
+  "dir": "Plaza del Cardenal Cisneros, 3, 28040 Madrid",
+  "campus": "Ciudad Universitaria",
+  "mapa": "Plaza del Cardenal Cisneros, Madrid",
+  "metro": "Metro Ciudad Universitaria o Moncloa",
+  "va": "Aprendes la ciencia que hace volar aviones y cohetes, con una base muy fuerte de matemáticas y física, sin especializarte en una sola rama.",
+  "clave": [
+   "<b>Las que lo definen:</b> Mecánica de Fluidos, Aerodinámica, Mecánica del Vuelo, Motores a Reacción, Estructuras Aeronáuticas, Mecánica Orbital y Vehículos Espaciales.",
+   "<b>También:</b> dos de Mecánica, dos de Termodinámica, Materiales, Navegación Aérea, Aeropuertos y Gestión de Empresas.",
+   "<b>No hay itinerarios:</b> todo el mundo cursa casi lo mismo, con pocas optativas."
+  ],
+  "trabajos": [
+   "Con el máster, la profesión de ingeniero aeronáutico.",
+   "Investigación y desarrollo en aviones, satélites y cohetes.",
+   "Ingeniería, consultoría y simulación en otros sectores."
+  ],
+  "ojo": "Es un grado pensado para seguir con el máster. Si quieres especializarte ya en el grado, mira Ingeniería Aeroespacial.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Aeroespacial",
+    "En la misma escuela, con especialidad en cuarto."
+   ],
+   [
+    "UPM",
+    "Ingeniería en Tecnologías Industriales",
+    "También generalista, para la industria."
+   ],
+   [
+    "UCM",
+    "Física",
+    "Más teoría y menos ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gustan mucho las matemáticas y la física?",
+   "¿Cuento con estudiar seis años, con el máster?",
+   "¿Prefiero una base amplia antes que especializarme?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48095"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Telemática",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Sistemas de Telecomunicación",
+  "dir": "Calle de Nikola Tesla, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Nikola Tesla, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes cómo se comunican los ordenadores y los móviles: redes, internet, servicios en línea y su seguridad.",
+  "clave": [
+   "<b>Las que lo definen:</b> Redes y Servicios de Telecomunicación, Redes de Ordenadores, Programación Avanzada de Aplicaciones, Microprocesadores y Señales y Sistemas.",
+   "<b>El primer curso:</b> Álgebra Lineal, Cálculo, Análisis de Circuitos, Programación e Introducción a las Telecomunicaciones, entre otras.",
+   "<b>Los dos primeros cursos son comunes</b> a los grados de telecomunicación de la escuela. Hay al menos 31,5 créditos optativos."
+  ],
+  "trabajos": [
+   "Redes de empresas y operadoras.",
+   "Ciberseguridad y servicios en la nube.",
+   "Desarrollo de aplicaciones e internet de las cosas."
+  ],
+  "ojo": "Está entre la informática y las telecomunicaciones: también hay electrónica y ondas. Pregunta a la escuela qué habilitación profesional da.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Informática",
+    "Programas y sistemas, sin electrónica ni ondas."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Sistemas de Telecomunicación",
+    "En la misma escuela, con más antenas y radio."
+   ],
+   [
+    "UAH",
+    "Ingeniería Telemática",
+    "El mismo título en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me interesa cómo funciona internet por dentro?",
+   "¿Llevo bien la programación y también la física?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS48263"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09084"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería y Sistemas de Datos e Ingeniería Telemática (Campus Sur)",
+   "Ingeniería Electrónica de Comunicaciones - Ingeniería Telemática"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Diseño de Moda (UPM) y Comercio (UCM)",
+  "anos": "5 años (344 créditos, doble grado)",
+  "escuela": "Centro Superior de Diseño de Moda, adscrito a la UPM",
+  "dir": "Carretera de Valencia, km 7, 28031 Madrid",
+  "campus": "Campus Sur, y la parte de Comercio en la UCM (Avenida de Filipinas, 3)",
+  "mapa": "Centro Superior de Diseño de Moda, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Es un doble grado: en la UPM aprendes a diseñar y confeccionar colecciones de moda, y en la UCM a gestionar y vender como empresa.",
+  "clave": [
+   "<b>La parte de moda:</b> siete Proyectos, Moulage y Patronaje, Alta Costura, Materiales y Tecnología, Estilismo e Historia del Diseño de Moda.",
+   "<b>La parte de comercio:</b> Marketing, Contabilidad, Derecho, Estadística, Logística y Comercio Electrónico e Internacional.",
+   "<b>El primer curso:</b> Dibujo, Dibujo de Moda, Patronaje, dos Proyectos, Economía, Organización de Empresas y Marketing, entre otras."
+  ],
+  "trabajos": [
+   "Diseño y patronaje en marcas de moda.",
+   "Compras, producto y estilismo.",
+   "Tiendas, comercio electrónico y marca propia."
+  ],
+  "ojo": "Los cinco cursos tienen una carga alta, de hasta 76 créditos en un año. El centro de moda es adscrito a la UPM: pregunta el precio antes de solicitarlo.",
+  "otros": [
+   [
+    "URJC",
+    "Diseño y Gestión de Moda (Aranjuez)",
+    "Un solo grado de cuatro años."
+   ],
+   [
+    "UCM",
+    "Diseño",
+    "Diseño en general, no solo de moda."
+   ],
+   [
+    "UPM",
+    "Ingeniería en Diseño Industrial y Desarrollo de Producto",
+    "Diseñar objetos, desde la ingeniería."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta coser y dibujar, además de la moda?",
+   "¿Me interesa también la parte de empresa?",
+   "¿Tengo trabajos propios que enseñar en la entrevista?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47666"
+   ],
+   [
+    "Entrevista de acceso",
+    "https://admision.upm.es/grado/pruebaCSDMM"
+   ]
+  ],
+  "aviso": "<b>Hay que pasar una entrevista</b>, además de tener nota. En 2026 la inscripción ordinaria fue del 18 al 29 de mayo y del 8 al 24 de junio. Pide un currículum, una muestra de trabajos y una reserva de plaza por transferencia: lee antes las condiciones."
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería de Sistemas de Telecomunicación",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Sistemas de Telecomunicación",
+  "dir": "Calle de Nikola Tesla, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Nikola Tesla, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a diseñar los sistemas que envían información por el aire o por cable: antenas, radio, móviles, satélites y radar.",
+  "clave": [
+   "<b>Las que lo definen:</b> Señales y Sistemas, Transmisión y Propagación de Ondas, Antenas, Sistemas de Radiocomunicación y Tecnología de Alta Frecuencia.",
+   "<b>El primer curso:</b> Álgebra Lineal, dos de Cálculo, dos de Análisis de Circuitos, dos de Programación, Electrónica e Introducción a las Telecomunicaciones.",
+   "<b>Los dos primeros cursos son comunes</b> a los grados de telecomunicación de la escuela. Hay al menos 31,5 créditos optativos."
+  ],
+  "trabajos": [
+   "Redes móviles, radio y satélites.",
+   "Defensa, radar, aviación y espacio.",
+   "Instalaciones y proyectos de telecomunicación."
+  ],
+  "ojo": "Es la especialidad con más matemáticas de ondas y señales. Pregunta a la escuela qué habilitación profesional da.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería de Tecnologías de Telecomunicación",
+    "Más generalista, en Ciudad Universitaria, y con PARS."
+   ],
+   [
+    "UPM",
+    "Ingeniería Telemática",
+    "En la misma escuela, con más redes e internet."
+   ],
+   [
+    "UAH",
+    "Ingeniería en Sistemas de Telecomunicación",
+    "Un título parecido en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me intriga cómo viaja la señal del móvil?",
+   "¿Llevo bien las matemáticas y la física?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09082"
+   ],
+   [
+    "Plan de estudios 2025-26",
+    "https://www.upm.es/gsfs/SFS32911"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Tecnologías para la Sociedad de la Información",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI de Sistemas Informáticos",
+  "dir": "Calle de Alan Turing, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Alan Turing, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a montar y mantener lo que hace funcionar los servicios digitales: servidores, redes, bases de datos, nube y seguridad.",
+  "clave": [
+   "<b>Las que lo definen:</b> Administración de Redes, de Sistemas Operativos y de Bases de Datos, Seguridad en Sistemas y Redes, Sistemas Distribuidos y Computación en la Nube.",
+   "<b>El primer curso:</b> Análisis Matemático, Álgebra, Lógica y Matemática Discreta, Programación, Estructura de Datos, Computadores y Seguridad.",
+   "<b>Prácticas:</b> hay 27 créditos entre optativas y prácticas en empresa."
+  ],
+  "trabajos": [
+   "Administración de sistemas, redes y nube.",
+   "Ciberseguridad.",
+   "Desarrollo de servicios web y comercio electrónico."
+  ],
+  "ojo": "El nombre despista: es un grado de informática. Los dos primeros cursos son casi iguales a los de Ingeniería del Software.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería del Software",
+    "Más construir programas y menos administrar sistemas."
+   ],
+   [
+    "UPM",
+    "Sistemas de Información",
+    "Más empresa y gestión."
+   ],
+   [
+    "UPM",
+    "Ingeniería Telemática",
+    "Redes, con más electrónica y física."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta que las cosas funcionen, no solo crearlas?",
+   "¿Me interesan las redes y la seguridad?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47902"
+   ]
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería Electrónica de Comunicaciones",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Sistemas de Telecomunicación",
+  "dir": "Calle de Nikola Tesla, s/n, 28031 Madrid",
+  "campus": "Campus Sur",
+  "mapa": "Calle Nikola Tesla, Madrid",
+  "metro": "Metro Sierra de Guadalupe y autobús",
+  "va": "Aprendes a diseñar los aparatos y circuitos que hay dentro de un móvil, un router o un satélite, y los programas que los controlan.",
+  "clave": [
+   "<b>Las que lo definen:</b> Diseño Digital I y II, Electrónica Analógica, Microprocesadores, Sistemas de Control y Tecnologías de Producción de Sistemas Electrónicos.",
+   "<b>El primer curso:</b> Álgebra Lineal, dos de Cálculo, dos de Análisis de Circuitos, dos de Programación, Electrónica e Introducción a las Telecomunicaciones.",
+   "<b>Los dos primeros cursos son comunes</b> a los grados de telecomunicación de la escuela. Hay al menos 31,5 créditos optativos."
+  ],
+  "trabajos": [
+   "Diseño de circuitos y de chips.",
+   "Programación de aparatos para coches, medicina o espacio.",
+   "Internet de las cosas y equipos de comunicaciones."
+  ],
+  "ojo": "Mezcla electrónica y programación a partes parecidas. Pregunta a la escuela qué habilitación profesional da.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Electrónica Industrial y Automática",
+    "La electrónica de fábricas y robots."
+   ],
+   [
+    "UPM",
+    "Ingeniería de Computadores",
+    "Más informática y menos circuitos."
+   ],
+   [
+    "UCM",
+    "Ingeniería Electrónica de Comunicaciones",
+    "El mismo título en otra universidad."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta montar y arreglar aparatos?",
+   "¿Me interesa programar cosas que se tocan?",
+   "¿Me encaja el Campus Sur?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS50389"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería Electrónica de Comunicaciones - Ingeniería Telemática"
+  ]
+ },
+ {
+  "u": "UPM",
+  "t": "Ingeniería en Diseño Industrial y Desarrollo de Producto",
+  "anos": "4 años (240 créditos)",
+  "escuela": "ETSI y Diseño Industrial",
+  "dir": "Ronda de Valencia, 3, 28012 Madrid",
+  "campus": "Madrid Ciudad",
+  "mapa": "Ronda de Valencia, Madrid",
+  "metro": "Metro Embajadores",
+  "va": "Aprendes a inventar y desarrollar productos, desde el primer boceto hasta la fabricación: que sean útiles, bonitos, seguros y posibles de fabricar.",
+  "clave": [
+   "<b>Las que lo definen:</b> Diseño Básico, tres Talleres de Diseño, Modelos y Prototipos, Ergonomía, Ecodiseño, Tecnologías de Fabricación y Envase y Embalaje.",
+   "<b>El primer curso:</b> Álgebra Lineal, Cálculo, Ampliación de Matemáticas, dos de Física, Química, Estadística, Informática, Expresión Gráfica y Dibujo Artístico.",
+   "<b>Prácticas en empresa:</b> pueden cubrir los 18 créditos optativos de cuarto."
+  ],
+  "trabajos": [
+   "Diseño de producto, mobiliario y envases.",
+   "Prototipos, modelado e impresión en 3D.",
+   "Desarrollo de producto en la industria y estudios de diseño."
+  ],
+  "ojo": "Es una ingeniería: el primer curso tiene casi las mismas matemáticas y física que Mecánica. La UPM no indica que habilite para una profesión regulada.",
+  "otros": [
+   [
+    "UPM",
+    "Ingeniería Mecánica",
+    "En la misma escuela, con más cálculo y menos creatividad."
+   ],
+   [
+    "UCM",
+    "Diseño",
+    "Más creatividad y sin la parte de ingeniería."
+   ],
+   [
+    "UPM",
+    "Fundamentos de la Arquitectura",
+    "Diseñar edificios en lugar de objetos."
+   ]
+  ],
+  "preguntas": [
+   "¿Me gusta dibujar y también saber cómo se fabrica?",
+   "¿Llevo bien las matemáticas y la física?",
+   "¿Disfruto haciendo maquetas y prototipos?"
+  ],
+  "fuentes": [
+   [
+    "Plan de estudios 2026-27",
+    "https://www.upm.es/gsfs/SFS47657"
+   ],
+   [
+    "Ficha del grado en la UPM",
+    "https://www.upm.es/Estudiantes/Estudios_Titulaciones/EstudiosOficialesGrado/ArticulosRelacionados?fmt=detail&prefmt=articulo&id=CON09031"
+   ]
+  ],
+  "dobles": [
+   "Ingeniería en Diseño Industrial y Desarrollo de Producto - Ingeniería Mecánica"
+  ]
+ }
+]

@@ -54,6 +54,10 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font
 th{text-align:left;font-size:14px;color:var(--soft);font-weight:600}th,td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
 td small{display:block;color:var(--soft);font-size:14px}.n{text-align:right;white-space:nowrap}td.n b{font-size:18px}
 .note{color:var(--soft);font-size:15px}
+.fgl{max-width:640px!important;margin-left:max(0px,calc((100% - 1240px)/2))!important}#ficha>h3{font-size:clamp(24px,3vw,30px);margin:32px 0 6px}#ficha .aviso{border:1.5px solid var(--red);border-radius:10px;padding:14px 18px;margin:16px 0;max-width:none}
+.datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px 36px;background:var(--tint);border-radius:10px;padding:22px 24px;margin:18px 0 28px}.datos span{display:block;color:var(--soft);font-size:15px}.datos b{display:block}.datos b.big{font-size:34px;font-variant-numeric:tabular-nums}.datos p{margin:0}
+.tpars{border:1.5px solid var(--blue);border-radius:10px;padding:14px 18px;margin:0 0 18px}.tpars p{margin:0;max-width:none}
+.ia{background:var(--tint);border-radius:10px;padding:22px 24px;margin-top:28px}.ia .modo{margin:14px 0 8px}.ia .modo a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}.ia textarea{width:100%;height:300px;font:15px/1.5 "Source Sans 3",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:6px;padding:12px}
 .bar{display:grid;grid-template-columns:2fr 1.2fr 1fr 1.2fr;gap:12px;margin-bottom:14px;align-items:end}@media(max-width:760px){.bar{grid-template-columns:1fr 1fr}.bar label:first-child{grid-column:1/-1}}
 summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--link)}#serie td:first-child{white-space:nowrap}#serie th{min-width:92px}#tb td,#pt td{vertical-align:middle}
 .b2{grid-template-columns:1fr 2fr}.b3{grid-template-columns:2fr 1.2fr 1.6fr}@media(max-width:760px){.b2,.b3{grid-template-columns:minmax(0,1fr)}}
@@ -103,7 +107,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <label for="demanda"><span id="ld"></span><input id="demanda" type="range" min="10" max="80" value="60"></label></div>
 </div></div></header>
 
-<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
+<nav class="scroll" aria-label="Apartados"><a class="yo" href="#entro">¿Dónde entraría?</a><a href="#grado">¿De qué va?</a><a href="#nota">Tu nota</a><a href="#corte">Notas de corte</a><a href="#preinscripcion">Preinscripción</a><a href="#espera">Lista de espera</a><a href="#traslados">Traslados</a><a href="#admision">Universidades</a></nav>
 
 <!-- TEXTO EDITABLE: desde aquí hasta "FIN DEL TEXTO". Cambia lo que hay entre las etiquetas, no las etiquetas. -->
 <main>
@@ -111,6 +115,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <h2>¿Qué quieres saber?</h2>
 <ul class="lista">
 <li class="yo"><a href="#entro"><b>¿Dónde entraría?</b><span>Pon tus notas y mira qué grados tendrías a tiro.</span></a></li>
+<li><a href="#grado"><b>¿De qué va cada grado?</b><span>Qué se estudia, en qué se trabaja y dónde está.</span></a></li>
 <li><a href="#nota"><b>Tu nota</b><span>Cómo se calcula y qué materias te suman más.</span></a></li>
 <li><a href="#corte"><b>Notas de corte</b><span>Qué son y cómo han cambiado desde 2013.</span></a></li>
 <li><a href="#preinscripcion"><b>Preinscripción</b><span>Pasos, fechas y cómo ordenar tus 12 opciones.</span></a></li>
@@ -141,6 +146,13 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div id="hr" aria-live="polite"></div></div>
 </div></div>
 <p class="note" style="margin-top:24px">Es una orientación, no una garantía de plaza. Usamos las notas de corte del grupo general de la convocatoria ordinaria de 2026-27 y las ponderaciones para entrar en 2027-28. Entre 2025-26 y 2026-27, cuatro de cada cinco notas de corte cambiaron medio punto o menos: por eso llamamos «justo» a lo que queda a menos de medio punto. La nota de corte de 2027 no se sabrá hasta julio, y después aún queda la <a href="#espera">lista de espera</a>.</p>
+</section>
+
+<section class="band" id="grado">
+<h2>¿De qué va cada grado?</h2>
+<p>Elige un grado y mira qué se estudia, en qué se trabaja, a qué otros se parece y dónde está. Por ahora solo hay fichas de la Politécnica (UPM).</p>
+<label for="fg" class="fgl">Grado<select id="fg"></select></label>
+<div id="ficha" aria-live="polite"></div>
 </section>
 
 <section class="band" id="nota">
@@ -530,7 +542,7 @@ function pars(){const l=ROWS.filter(r=>r.g).map(r=>({r,s:ROWS.find(x=>x.u===r.u&
  $('pt').innerHTML=l.map(({r,s})=>{const d=r.u5-s.u5;return`<tr><td>${esc(r.t)}${r.c?`<small>${esc(r.c)}</small>`:''}</td><td>${r.u}</td><td class="n"><b>${f3(r.u5)}</b></td><td class="n">${f3(s.u5)}</td><td class="n">${(d<0?'−':'+')+f3(Math.abs(d))}</td><td><button type="button" data-p="${r.i}" data-g="${s.i}" aria-label="Comparar en el gráfico ${esc(r.t)}, ${r.u}, con el grado solo">Comparar</button></td></tr>`}).join('')}
 $('pt').onclick=e=>{const b=e.target.closest('button');if(b){sel=[+b.dataset.p,+b.dataset.g];store.set('pau-sel',sel.map(k=>ROWS[k].id));chart();lista();ir('historico')}};
 const ro=new ResizeObserver(draw);ro.observe($('chart'));
-fetch('notas.json').then(r=>r.json()).then(d=>{Y=d[0].cursos;ROWS=d.slice(1).map((r,i)=>({...r,i,id:r.u+'|'+r.t+'|'+(r.c||''),u5:r.o.at(-1),dif:r.o.at(-1)!=null&&r.o.at(-2)!=null?Math.round((r.o.at(-1)-r.o.at(-2))*1000)/1000:null,k:norm(r.t+' '+(r.c||'')+(r.g?' PARS programa academico ingeniero ':' ')+' '+r.u+' '+UN[r.u])}));
+const CORTES=fetch('notas.json').then(r=>r.json()).then(d=>{Y=d[0].cursos;ROWS=d.slice(1).map((r,i)=>({...r,i,id:r.u+'|'+r.t+'|'+(r.c||''),u5:r.o.at(-1),dif:r.o.at(-1)!=null&&r.o.at(-2)!=null?Math.round((r.o.at(-1)-r.o.at(-2))*1000)/1000:null,k:norm(r.t+' '+(r.c||'')+(r.g?' PARS programa academico ingeniero ':' ')+' '+r.u+' '+UN[r.u])}));
  const g=store.get('pau-sel')||d[0].inicio;sel=g.map(k=>ROWS.findIndex(r=>r.id===k)).filter(i=>i>=0).slice(0,4);
  lista();chart();pars();calc();POND.then(entro).catch(()=>{$('gc').textContent='No se han podido cargar las ponderaciones. Recarga la página.'})}).catch(()=>{$('cuenta').textContent='No se han podido cargar las notas de corte. Recarga la página.'});
 calc();
@@ -576,6 +588,30 @@ function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u
  $('hr').innerHTML=`<div class="meta">${h}</div>${PRUEBA(r)?`<p><b>Además de la nota:</b> ${PRUEBA(r)[1]}</p>`:''}${t}<h3>Materias que suman en este grado</h3><p><b>Ponderan 0,2:</b> ${de2.map(esc).join(', ')||'ninguna'}.</p><p><b>Ponderan 0,1:</b> ${de1.map(esc).join(', ')||'ninguna'}.</p>${g[3]?`<p class="note">${{1:'Historia de España / Historia de la Filosofía: solo pondera Historia de la Filosofía.',2:'Lengua extranjera adicional: solo pondera Francés.',3:'La tabla oficial da dos pesos distintos para este doble grado: consúltalo en la UAM.'}[g[3]]}</p>`:''}`}
 function gradosE(i){const l=eR.filter(r=>r.u===$('hu').value).sort((a,b)=>a.t.localeCompare(b.t,'es'));$('ht').innerHTML=l.map(r=>`<option value="${r.i}">${esc(r.t)}</option>`).join('');if(i!=null)$('ht').value=i;meta()}
 function verE(m){modo=m;$('r1').hidden=m!==1;$('r2').hidden=m!==2;for(const i of[1,2]){$('m'+i).className=i===m?'on':'';$('m'+i).setAttribute('aria-pressed',i===m)}m===1?tiro():meta()}
+function fichas(M,G,F){
+ const de=(u,t)=>ROWS.find(r=>r.u===u&&r.t===t),li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+ F.forEach(f=>f.n=f.corto||f.t);F.sort((a,b)=>a.n.localeCompare(b.n,'es'));$('fg').innerHTML=F.map((f,i)=>`<option value="${i}">${esc(f.n)}</option>`).join('');
+ const pinta=()=>{const f=F[+$('fg').value],r=de(f.u,f.t),g=G[r.p][2],pesan=k=>M.filter((m,i)=>g[i]===k),a=r.o.at(-2),S=f.sedes||[],PA=ROWS.filter(x=>x.u===f.u&&x.g===f.t&&x.u5!=null),DO=(f.dobles||[]).map(t=>de(f.u,t)),nom=x=>x.t.replace(' (PARS)',''),donde=x=>`<b>${esc(x.escuela)}</b><p>${esc(x.dir)}. ${/^Campus/.test(x.campus)?'':'Campus: '}${esc(x.campus)}.</p><p>${esc(x.metro)}.</p><p><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(x.mapa)}" target="_blank" rel="noopener">Ver en OpenStreetMap</a></p>`;
+  store.set('pau-ficha',f.t);
+  const q=`Soy estudiante de 2.º de Bachillerato en Madrid y estoy pensando en estudiar ${/doble grado/.test(f.anos)?"el doble grado en":"el grado en"} ${f.n} en la Universidad Politécnica de Madrid (UPM). Se estudia en: ${f.escuela}, ${f.dir}${S.map(x=>`; también en ${x.escuela}, ${x.dir} (nota de corte de ${Y.at(-1)}: ${f3(de(f.u,x.t).u5)})`).join('')}.
+Datos que ya tengo: nota de corte de ${Y.at(-1)}: ${f3(r.u5)}${a!=null?`; de ${Y.at(-2)}: ${f3(a)}`:''}. Ponderan 0,2: ${pesan('2').join(', ')||'ninguna'}.${f.aviso?` ${PRUEBA(r)[0]}.`:''}${PA.map(x=>` Tiene un PARS, ${nom(x)}: ${x.c}, con nota de corte propia de ${f3(x.u5)}.`).join('')}
+Busca en internet antes de responder y explícamelo con lenguaje sencillo, en menos de 400 palabras:
+1. De qué va, en dos frases.
+2. Asignaturas clave: las más importantes, las que suelen costar más y qué materias de Bachillerato ayudan.
+3. Trabajos habituales al terminar, y si hace falta un máster, una licencia o una oposición para ejercer.${PA.length?' Explica también qué ventajas e inconvenientes tiene elegir el PARS en lugar del grado solo.':''}
+4. Grados parecidos en las universidades públicas de Madrid: en qué se diferencian y para quién encaja mejor cada uno.
+5. Cómo es estudiar allí: cómo se llega en transporte público y qué hay en el campus.
+6. Tres preguntas que debería hacerme antes de elegirlo.
+Usa el plan de estudios oficial de la UPM y enlázalo. Distingue lo que dice la universidad de lo que es opinión tuya. Si no estás seguro de algo, dilo y no lo inventes.`;
+  $('ficha').innerHTML=`<h3>${esc(f.n)}</h3><p>${f.va}</p>${f.aviso?`<p class="aviso">${f.aviso}</p>`:''}
+<div class="datos"><div><span>Nota de corte de ${Y.at(-1)}${f.sede?` (${esc(f.sede)})`:''}</span><b class="big">${f3(r.u5)}</b><span>${a!=null?`${f3(a)} el curso anterior`:''}</span></div><div><span>Duración</span><b>${f.anos}</b><span style="margin-top:12px">Ponderan 0,2</span><p>${esc(pesan('2').join(', ')||'Ninguna')}</p></div><div><span>Dónde se estudia</span>${donde(f)}</div>${S.map(x=>{const y=de(f.u,x.t),z=y.o.at(-2);return `<div><span>Nota de corte de ${Y.at(-1)} (${esc(x.sede)})</span><b class="big">${f3(y.u5)}</b><span>${z!=null?`${f3(z)} el curso anterior`:''}</span>${donde(x)}</div>`}).join('')}</div>${PA.map(x=>`<div class="tpars"><p><b>Este grado tiene PARS: ${esc(nom(x))}</b> (corte ${f3(x.u5)}). Es un programa que une ${esc(x.c.replace('Grado en','el Grado en').replace('+ Máster','y el Máster'))}. Se pide aparte en la preinscripción y tiene su propia nota de corte. <a href="#pars">Qué es un PARS</a></p></div>`).join('')}${DO.length?`<p><b>También en doble grado:</b> ${DO.map(x=>`${esc(x.t)} (corte ${f3(x.u5)})`).join('; ')}.</p>`:''}
+<div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))"><div><h3>Asignaturas clave</h3>${li(f.clave)}</div><div><h3>Trabajos habituales</h3>${li(f.trabajos)}<p><b>Ten en cuenta:</b> ${f.ojo}</p></div>
+<div><h3>Grados parecidos</h3>${li(f.otros.map(([u,t,x])=>`<b>${esc(t)}, ${u}</b> (corte ${f3(de(u,t).u5)}). ${x}`))}</div><div><h3>Pregúntate</h3>${li(f.preguntas)}</div></div>
+<p class="note">Asignaturas, duración y dirección salen de la UPM: ${f.fuentes.map(([n,h])=>`<a href="${esc(h)}">${n}</a>`).join(' · ')}. Los trabajos, los parecidos y las preguntas son una orientación de esta web.</p>
+<div class="ia"><h3>Sigue preguntando a una IA</h3><p>La pregunta ya va escrita, con los datos de este grado. Puede equivocarse: comprueba lo importante en la web de la universidad.</p><div class="modo"><a href="https://chatgpt.com/?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">Preguntar a ChatGPT</a><button type="button" id="copia">Copiar la pregunta</button></div><p class="note" id="copiado" aria-live="polite">Si usas otra IA, copia la pregunta y pégala allí.</p>
+<details><summary>Ver la pregunta</summary><textarea id="preg" readonly aria-label="Pregunta para la IA">${esc(q)}</textarea></details><p class="note" style="margin:0">Mira la edad mínima de cada una. En ChatGPT, los menores de 18 años necesitan permiso de su padre, madre o tutor. Claude y Perplexity son solo para mayores de 18.</p></div>`;
+  $('copia').onclick=()=>{const t=$('preg'),ok=()=>$('copiado').textContent='Copiada. Pégala en la IA que prefieras.',no=()=>{t.closest('details').open=true;t.focus();t.select();$('copiado').textContent='No se ha podido copiar sola. Está seleccionada abajo: cópiala tú.'};navigator.clipboard?navigator.clipboard.writeText(q).then(ok,no):no()}};
+ const g0=F.findIndex(f=>f.t===store.get('pau-ficha'));if(g0>=0)$('fg').value=g0;$('fg').onchange=pinta;pinta()}
 function entro([M,G]){eM=M;eG=G;eR=ROWS.filter(r=>r.p!=null&&r.u5!=null);
  const o=M.map(m=>m).sort((a,b)=>a.localeCompare(b,'es')).map(m=>`<option>${esc(m)}</option>`).join('');
  $('gm').innerHTML=[0,1,2,3,4].map(i=>`<div class="row"><select id="gs${i}" aria-label="Materia ${i+1}"><option value="">Elige materia</option>${o}</select><input id="gx${i}" inputmode="decimal" aria-label="Nota de la materia ${i+1}"></div>`).join('');
@@ -590,6 +626,7 @@ function entro([M,G]){eM=M;eG=G;eR=ROWS.filter(r=>r.p!=null&&r.u5!=null);
 
 /* ponderaciones */
 const POND=fetch('ponderaciones.json').then(r=>r.json());
+Promise.all([POND,fetch('fichas.json').then(r=>r.json()),CORTES]).then(([[M,G],F])=>fichas(M,G,F)).catch(()=>{$('ficha').textContent='No se han podido cargar las fichas. Recarga la página.'});
 POND.then(([M,G])=>{
  const cuenta=(i,v)=>G.filter(g=>g[2][i]===v).length;
  $('pm').innerHTML=M.map((m,i)=>[m,i]).sort((a,b)=>a[0].localeCompare(b[0],'es')).map(([m,i])=>`<option value="${i}">${esc(m)}</option>`).join('');$('pm').value=M.indexOf('Biología');
