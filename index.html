@@ -51,6 +51,8 @@ button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .out b.big{display:block;font-size:54px;font-weight:800;font-variant-numeric:tabular-nums}.out span{display:block}.out hr{border:0;border-top:1px solid #ffffff66;margin:16px 0}.out a{color:#fff}
 .formula{font:700 clamp(18px,2.6vw,25px)/1.35 Archivo,sans-serif;margin:0 0 14px;max-width:none}
 #nube{margin-top:44px}#nube h3{font-size:22px}#nube h3+p{max-width:none}#nsvg svg{display:block;overflow:visible;touch-action:pan-y}#nsvg text{font:15px 'Source Sans 3',sans-serif;fill:var(--ink)}#nsvg .ej{fill:var(--soft)}#nsvg .et{stroke:var(--bg);stroke-width:4px;paint-order:stroke;pointer-events:none}#nsvg .s{font-weight:700}#nsvg circle{fill:var(--c1);stroke:var(--bg);stroke-width:2}#nsvg .fi{fill:var(--c2)}#nsvg .aro{fill:none;stroke:var(--c1)}#nsvg .aro.fi{stroke:var(--c2)}.rej{stroke:var(--line);stroke-width:1;opacity:.6}.ten{stroke:var(--soft);stroke-width:2;stroke-dasharray:7 6}#ninfo{min-height:52px;margin-top:12px;max-width:none}#ninfo button{margin-left:6px}.ley{font-size:15px;color:var(--soft);display:flex;align-items:center;gap:8px}.ley i{width:13px;height:13px;border-radius:50%;background:var(--c2)}.ley .t{width:26px;height:0;border-radius:0;background:none;border-top:2px dashed var(--soft);margin-left:14px}
+.out .bt{background:#fff;color:#1b3fc4}.dosb{display:flex;flex-wrap:wrap;gap:10px}.bt{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:8px 16px;border-radius:6px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}.bt[hidden]{display:none}
+#gv:empty{display:none}#gv{margin:10px 0}
 .tasas{max-width:760px;margin:0}.tasas+.note{margin-top:14px}#ficha>h3~h3{font-size:22px}.tasas .n{padding-right:0;padding-left:12px}#ficha h3+p{max-width:none}
 @media(max-width:600px){.tasas .n{padding-left:7px}.tasas th{font-size:13px}.tasas td.n b{font-size:16px}}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:16px}
@@ -140,8 +142,9 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <h3 style="margin-top:20px">Materias que pueden sumar</h3>
 <p class="note">La obligatoria de tu modalidad y hasta tres voluntarias, más una segunda lengua extranjera. Cuentan las dos que más suman en cada grado.</p>
 <div id="gm"></div>
+<p id="gv" aria-live="polite"></p>
 <p class="note" id="gn">Las notas que aparecen al abrir son un ejemplo: cámbialas por las tuyas. Se guardan solo en este dispositivo.</p>
-<button id="gr" type="button">Volver al ejemplo</button></div>
+<div class="dosb"><button id="gr" type="button">Volver al ejemplo</button><button id="gz" type="button">Limpiar</button></div></div>
 <div>
 <div id="r1"><div class="bar b2"><label for="gu">Universidad<select id="gu"></select></label><label for="gq">Filtrar por grado<input id="gq" type="search" placeholder="Enfermería, ingeniería, ADE…"></label></div>
 <p id="gc" aria-live="polite"></p><div class="g3 pesos tiro" id="gl"></div></div>
@@ -153,7 +156,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 
 <section class="band" id="grado">
 <h2>¿De qué va cada grado?</h2>
-<p>Elige un grado y mira qué se estudia, en qué se trabaja, a qué otros se parece y dónde está. Por ahora solo hay fichas de la Politécnica (UPM).</p>
+<p>Elige un grado y mira qué se estudia, en qué se trabaja, a qué otros se parece y dónde está. Por ahora solo hay fichas de la Politécnica (UPM). Si buscas un grado de otra universidad, mira si tendrías nota en <a href="#entro">¿Dónde entraría?</a> o cómo ha cambiado su corte en <a href="#historico">el buscador de notas de corte</a>.</p>
 <label for="fg" class="fgl">Grado<select id="fg"></select></label>
 <div id="ficha" aria-live="polite"></div>
 <div id="nube"></div>
@@ -196,8 +199,8 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <div class="row"><label for="v2">Materia 2</label><input id="v2" inputmode="decimal"><select id="q2" aria-label="Ponderación de la materia 2"></select></div>
 <div class="row"><label for="v3">Materia 3</label><input id="v3" inputmode="decimal"><select id="q3" aria-label="Ponderación de la materia 3"></select></div>
 <p class="note">Busca el peso de cada materia en el <a href="#ponderaciones">buscador de ponderaciones</a> o en la <a href="https://www.comunidad.madrid/docs/2026-11/ponderaciones-27-28_10-11-26.pdf">tabla oficial de la Comunidad de Madrid</a>. Las notas que aparecen al abrir son un ejemplo: cámbialas por las tuyas.</p>
-<button id="reset" type="button">Volver al ejemplo</button></div>
-<div class="out" aria-live="polite"><span>Nota de admisión</span><b class="big" id="na"></b><span id="nd"></span><hr><span>Nota de acceso (CAU)</span><b id="cau" style="font-size:24px"></b><hr><span id="caben"></span></div>
+<div class="dosb"><button id="reset" type="button">Volver al ejemplo</button><button id="limpia" type="button">Limpiar</button></div></div>
+<div class="out" aria-live="polite"><span>Nota de admisión</span><b class="big" id="na"></b><span id="nd"></span><hr><span>Nota de acceso (CAU)</span><b id="cau" style="font-size:24px"></b><hr><span id="caben"></span><a id="pasa" class="bt" href="#entro" hidden>Usar estas notas en «¿Dónde entraría?»</a></div>
 </div></section>
 
 <section class="band" id="ponderaciones">
@@ -454,8 +457,8 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 
 <footer class="band" id="fuentes">
 <h2>Fuentes</h2>
-<ul id="f1"></ul>
-<div style="margin-top:32px"><h3>Sobre esta web</h3><p>Web informativa, no oficial. Los plazos y criterios los fijan cada curso la Comunidad de Madrid y las universidades: compruébalos en su web antes de hacer un trámite. Datos consultados el 30 de diciembre de 2026.</p>
+<div id="f1" class="g3"></div>
+<div style="margin-top:32px"><h3>Sobre esta web</h3><p>Web informativa, no oficial. Los plazos y criterios los fijan cada curso la Comunidad de Madrid y las universidades: compruébalos en su web antes de hacer un trámite. Datos consultados el 30 y el 31 de diciembre de 2026.</p>
 <p>Las opiniones son del autor, no de la Comunidad de Madrid ni de las universidades.</p></div>
 </footer>
 <div id="paso"><a id="sg"></a><a id="ini" href="#inicio">Volver al inicio</a></div>
@@ -465,7 +468,7 @@ footer a{overflow-wrap:anywhere}footer li{font-size:15px}
 <!-- FIN DEL TEXTO: lo que sigue es el programa de la calculadora, los buscadores y los gráficos -->
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const f3=x=>x==null?'':x.toFixed(3).replace('.',','),num=s=>{s=String(s).trim().replace(',','.');return s===''||isNaN(s)?null:+s};
+const f3=x=>x==null?'':x.toFixed(3).replace('.',','),num=s=>{s=String(s).trim().replace(/[,'’]/,'.');return/^-?(\d+\.?\d*|\.\d+)$/.test(s)?+s:null},raro=s=>String(s).trim()!==''&&num(s)==null,NONUM='Hay una nota que no es un número. Escríbela así: 7,5.',BACH='Para presentarte a la PAU necesitas el Bachillerato aprobado, con un 5 o más de media.';
 const MQ=matchMedia('(max-width:600px)');
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 
@@ -488,19 +491,25 @@ function calc(save){
  const v=Object.fromEntries(ids.map(i=>[i,$(i).value]));if(save===true)store.set('pau-calc',v);
  const mal=ids.some(i=>!/^[pq]/.test(i)&&num(v[i])!=null&&(num(v[i])<0||num(v[i])>10));
  const ob=['nb','e1','e2','e3','e4'].map(i=>num(v[i]));nota=null;
- const no=t=>{$('na').textContent='–';$('nd').textContent=t;$('cau').textContent='–';$('caben').textContent=''};
+ const no=t=>{$('na').textContent='–';$('nd').textContent=t;$('cau').textContent='–';$('caben').textContent='';$('pasa').hidden=true};
+ if(ids.some(i=>raro(v[i])))return no(NONUM);
  if(mal)return no('Las notas van de 0 a 10.');
  if(ob.some(x=>x==null))return no('Rellena la media de Bachillerato y los cuatro exámenes.');
+ if(ob[0]<5)return no(BACH);
  const r=x=>Math.round((x+1e-9)*1000)/1000,fa=r((ob[1]+ob[2]+ob[3]+ob[4])/4),cau=r(.6*ob[0]+.4*fa);
  if(fa<4)return no('La fase de acceso sale a '+f3(fa)+' y hace falta un 4 para calcular la nota.');
  if(cau<5){no('Con menos de 5 no hay acceso.');$('cau').textContent=f3(cau);return}
  const s=[['e4','p4'],['v1','q1'],['v2','q2'],['v3','q3']].map(([a,b])=>(num(v[a])??0)>=5?num(v[a])*+v[b]:0).sort((a,b)=>b-a);
- nota=r(cau+s[0]+s[1]);$('na').textContent=f3(nota);$('nd').textContent='Suman '+f3(r(s[0]+s[1]))+' puntos tus dos mejores materias.';$('cau').textContent=f3(cau);caben()}
+ nota=r(cau+s[0]+s[1]);$('na').textContent=f3(nota);$('nd').textContent='Suman '+f3(r(s[0]+s[1]))+' puntos tus dos mejores materias.';$('cau').textContent=f3(cau);$('pasa').hidden=false;caben()}
 function caben(){if(nota==null||!ROWS.length)return;const l=ROWS.filter(r=>r.u5!=null),k=l.filter(r=>r.u5<=nota).length;
  $('caben').innerHTML=`Con esa nota se llegaba al corte de ${k} de ${l.length} estudios en ${Y.at(-1)}, si las ponderaciones fueran las mismas. <a href="#historico" id="ver">Verlos</a>`;
  $('ver').onclick=()=>{$('fn').value=f3(nota);pag=0;lista()}}
 ids.forEach(i=>$(i).addEventListener('input',()=>calc(true)));
-$('reset').onclick=()=>{put(ej);calc(true)};put(store.get('pau-calc')||ej);
+$('reset').onclick=()=>{put(ej);calc(true)};
+$('limpia').onclick=()=>{put(Object.fromEntries(ids.map(i=>[i,/^[pq]/.test(i)?'0':''])));calc(true);$('nb').focus()};
+/* lleva las notas a «¿Dónde entraría?»; los nombres de las materias solo se conservan si ya vinieron de aquí */
+$('pasa').onclick=()=>{const e=[1,2,3,4].map(i=>num($('e'+i).value)),g=store.get('pau-paso')&&store.get('pau-entro'),v={b:$('nb').value.trim(),f:f3(Math.round((e.reduce((a,b)=>a+b,0)/4+1e-9)*1000)/1000).replace(/,?0+$/,''),m:['e4','v1','v2','v3',''].map((i,j)=>[g&&g.m?.[j]?.[0]||'',i?$(i).value.trim():''])};
+ store.set('pau-entro',v);store.set('pau-paso',true);if(eM.length){ponE(v);avisoE();$('gq').value='';$('gu').value='';verE(1)}};put(store.get('pau-calc')||ej);
 
 /* preferencias */
 const pr=['Medicina, UCM','Medicina, UAM','Enfermería, UCM','Fisioterapia, URJC','Biología, UAH'];let adm=2;
@@ -553,18 +562,21 @@ calc();
 
 /* ¿dónde entro? */
 const ejE={b:'8,2',f:'7,5',m:[['Matemáticas II','7,25'],['Biología','8'],['Química','6,5'],['',''],['','']]};
-let eM=[],eG=[],eR=[],modo=1;
+let eM=[],eG=[],eR=[],modo=1,abE={},filE=false;
 const r3=x=>Math.round((x+1e-9)*1000)/1000;
 function leeE(){return{b:$('gb').value,f:$('gf').value,m:[0,1,2,3,4].map(i=>[$('gs'+i).value,$('gx'+i).value])}}
 function ponE(v){$('gb').value=v.b;$('gf').value=v.f;v.m.forEach(([a,n],i)=>{$('gs'+i).value=eM.includes(a)?a:'';$('gx'+i).value=n})}
 /* suma de las dos materias que más aportan en un grado; g = fila de ponderaciones */
 function suma(g,ms){return ms.map(([i,n])=>n>=5?n*(+g[2][i])/10:0).sort((a,b)=>b-a).slice(0,2).reduce((a,b)=>a+b,0)}
 function datosE(){const v=leeE(),b=num(v.b),f=num(v.f),mal=x=>x!=null&&(x<0||x>10),ms=v.m.map(([a,n])=>[eM.indexOf(a),num(n)]).filter(x=>x[0]>=0&&x[1]!=null);
+ if(raro(v.b)||raro(v.f)||v.m.some(x=>raro(x[1])))return{err:NONUM};
  if(mal(b)||mal(f)||ms.some(x=>mal(x[1])))return{err:'Las notas van de 0 a 10.'};
  if(b==null)return{err:'Escribe tu media de Bachillerato.'};
- if(b<5)return{err:'Para presentarte a la PAU necesitas el Bachillerato aprobado, con un 5 o más de media.'};
+ if(b<5)return{err:BACH};
  if(new Set(ms.map(x=>x[0])).size<ms.length)return{err:'Has puesto la misma materia dos veces.'};
- return{b,f,ms}}
+ return{b,f,ms,mias:[...new Set(v.m.map(x=>eM.indexOf(x[0])).filter(i=>i>=0))]}}
+/* avisa de las notas que no suman porque les falta la materia */
+function avisoE(){const n=leeE().m.filter(([a,x])=>!a&&num(x)!=null).length;$('gv').innerHTML=n?`<b>${n===1?'Hay una nota sin materia y no suma':`Hay ${n} notas sin materia y no suman`}.</b> Elige a qué materia corresponde${n===1?'':' cada una'}.`:''}
 function tiro(){const d=datosE();const no=t=>{$('gc').textContent=t;$('gl').innerHTML=''};
  if(d.err)return no(d.err);if(d.f==null)return no('Escribe la media que esperas en los cuatro exámenes obligatorios.');
  if(d.f<4)return no('Hace falta al menos un 4 de media en los cuatro exámenes obligatorios para poder hacer el cálculo.');
@@ -574,21 +586,23 @@ function tiro(){const d=datosE();const no=t=>{$('gc').textContent=t;$('gl').inne
  const G=[['Con margen',`Habrías superado el corte de ${Y.at(-1)} en medio punto o más`,x=>x.d>=.5],['Justo','Habrías quedado a menos de medio punto, por arriba o por abajo',x=>x.d<.5&&x.d>-.5],['Difícil','Te habrían faltado entre medio punto y punto y medio',x=>x.d<=-.5&&x.d>=-1.5]];
  const lejos=l.filter(x=>x.d<-1.5).length;
  $('gc').innerHTML=l.length?`Tu nota de acceso sería <b>${f3(cau)}</b>. ${lejos?`Hay además ${lejos===1?'un estudio que te habría quedado':lejos+' estudios que te habrían quedado'} a más de punto y medio.`:''} Pulsa un grado para ver qué nota necesitarías.`:'Ningún estudio coincide con ese filtro.';
- const ab=Object.fromEntries([...$('gl').querySelectorAll('.tg')].map(d=>[d.dataset.h,d.open]));
+ if(!filE)abE=Object.fromEntries([...$('gl').querySelectorAll('.tg')].map(d=>[d.dataset.h,d.open]));filE=MQ.matches&&t.length>0;
  $('gl').innerHTML=l.length?G.map(([h,x,c])=>{const k=l.filter(c).sort((a,b)=>(h==='Difícil'?b.d-a.d:b.r.u5-a.r.u5)||a.r.t.localeCompare(b.r.t,'es'));
-  return`<details class="tg" data-h="${h}"${ab[h]??(!MQ.matches||h==='Justo')?' open':''}><summary><h3>${h} (${k.length})</h3></summary><p class="note">${x}</p><ul tabindex="0" aria-label="${h}">${k.map(({r,n,d})=>`<li><button type="button" data-i="${r.i}">${esc(r.t)}, ${r.u}</button><small>Tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}${PRUEBA(r)?`<br><b>${PRUEBA(r)[0]}</b>`:''}</small></li>`).join('')||'<li>Ninguno</li>'}</ul></details>`}).join(''):''}
+  return`<details class="tg" data-h="${h}"${(filE?k.length>0:abE[h]??(!MQ.matches||h==='Justo'))?' open':''}><summary><h3>${h} (${k.length})</h3></summary><p class="note">${x}</p><ul tabindex="0" aria-label="${h}">${k.map(({r,n,d})=>`<li><button type="button" data-i="${r.i}">${esc(r.t)}, ${r.u}</button><small>Tu nota ${f3(n)} · corte ${f3(r.u5)} · ${d<0?'−':'+'}${f3(Math.abs(d))}${PRUEBA(r)?`<br><b>${PRUEBA(r)[0]}</b>`:''}</small></li>`).join('')||'<li>Ninguno</li>'}</ul></details>`}).join(''):''}
 const PRUEBA=r=>r.u!=='UPM'?'':/INEF/.test(r.t)?['Además pide una prueba física','Para entrar hay que superar una <a href="https://admision.upm.es/grado/pruebasINEF">prueba física</a>, con su propio plazo. En 2026, la inscripción fue del 5 al 16 de junio y las pruebas, del 22 al 26 de junio.']:/Diseño de Moda/.test(r.t)?['Además pide una entrevista','Para entrar hay que hacer una <a href="https://admision.upm.es/grado/pruebaCSDMM">entrevista de acceso con muestra de trabajos</a>, con su propio plazo. En 2026, la primera inscripción fue del 18 al 29 de mayo.']:'';
 function meta(){const r=ROWS[+$('ht').value];if(!r)return;const d=datosE(),c=r.u5,g=eG[r.p];
  if(d.err){$('hr').innerHTML=`<p>${d.err}</p>`;return}
  const s=suma(g,d.ms),de2=eM.filter((m,i)=>g[2][i]==='2'),de1=eM.filter((m,i)=>g[2][i]==='1'),w=[...g[2]].map(Number).sort((a,b)=>b-a).slice(0,2).reduce((a,b)=>a+b,0),
   need=Math.ceil((c-.6*d.b-s)/.4*100-1e-6)/100,min=Math.max(4,Math.ceil((5-.6*d.b)/.4*100-1e-6)/100),f2=x=>x.toFixed(2).replace('.',','),x=Math.max(need,min);
- const tope=r3(.6*d.b+4+w);
+ /* mías: materias elegidas por el estudiante que ponderan en este grado, de más a menos peso */
+ const mias=d.mias.filter(i=>+g[2][i]).sort((a,b)=>g[2][b]-g[2][a]).slice(0,2),wm=mias.reduce((a,i)=>a+ +g[2][i],0),nm=mias.map(i=>esc(eM[i])).join(' y '),tope=r3(.6*d.b+4+w),topeM=r3(.6*d.b+4+wm);
  const cau=d.f==null?null:r3(.6*d.b+.4*d.f),ok=cau!=null&&d.f>=min,n=ok?r3(cau+s):null;let h='';
  if(x<=10)h=`<p>Con tu Bachillerato y tus materias, en los cuatro exámenes obligatorios habrías necesitado una media de</p><b class="big">${f2(x)}</b><p>para llegar a ${f3(c)}, el corte de ${Y.at(-1)}.${need<min?' Es el mínimo para tener acceso a la universidad: con él ya habrías llegado al corte.':''} El de 2027 puede ser distinto.</p>`;
- else h=`<p>El corte de ${Y.at(-1)} fue</p><b class="big">${f3(c)}</b><p>${tope<c?`Con tu media de Bachillerato, sacando un 10 en todo llegarías a ${f3(tope)}: por debajo de ese corte. La nota de corte cambia cada año, y quedan la <a href="#espera">lista de espera</a> y los <a href="#traslados">traslados</a>.`:'Con las notas que has puesto en las materias que ponderan no habrías llegado ni con un 10 en los cuatro exámenes obligatorios. Tendrías que sacar más en esas materias.'}</p>`;
+ else h=`<p>El corte de ${Y.at(-1)} fue</p><b class="big">${f3(c)}</b><p>${tope<c?`Con tu media de Bachillerato, sacando un 10 en todo y con las materias que más pesan aquí llegarías a ${f3(tope)}: por debajo de ese corte. La nota de corte cambia cada año, y quedan la <a href="#espera">lista de espera</a> y los <a href="#traslados">traslados</a>.`:topeM<c?`${mias.length?`Con las materias que has elegido (aquí ${mias.length>1?'suman':'solo suma'} ${nm}), sacando un 10 en todo llegarías a ${f3(topeM)}`:`No has elegido ninguna materia que sume en este grado. Con un 10 en los cuatro exámenes obligatorios llegarías a ${f3(topeM)}`}: por debajo de ese corte. Con las materias que más pesan aquí podrías llegar hasta ${f3(tope)}.`:'Con las notas que has puesto en las materias que ponderan no habrías llegado ni con un 10 en los cuatro exámenes obligatorios. Tendrías que sacar más en esas materias.'}</p>`;
  let t='';
  if(n!=null)t+=`<p>Con el ${f2(d.f)} que esperas, tu nota aquí sería <b>${f3(n)}</b>: ${r3(n-c)>=0?`${f3(r3(n-c))} puntos por encima de ese corte.`:`te habrían faltado ${f3(r3(c-n))} puntos.`}</p>`;
- if(n!=null&&n<c&&w&&tope>=c){const m=(c-cau)/(w/10);t+=m<=10?`<p>También podrías haber llegado con mejores notas en las materias que ponderan: con esa misma media, habrías necesitado un <b>${f2(Math.max(5,Math.ceil(m*100-1e-6)/100))}</b> de media en las dos que más pesan en este grado.</p>`:`<p>Solo con las materias que ponderan no habrías llegado, ni con dos dieces: tendrías que subir también la media de los cuatro exámenes obligatorios.</p>`}
+ if(n!=null&&n<c&&w&&topeM>=c){const m=wm?(c-cau)/(wm/10):99,mejor=wm<w?' Con otras materias podrías sumar más en este grado: están en la lista de abajo.':'';
+  t+=!wm?`<p>No has elegido ninguna materia que sume en este grado. Mira abajo cuáles suman.</p>`:m<=10?`<p>También podrías haber llegado con mejores notas en tus materias: con esa misma media, habrías necesitado un <b>${f2(Math.max(5,Math.ceil(m*100-1e-6)/100))}</b> en ${nm}${mias.length>1?', de media':''}.${mejor}</p>`:`<p>Solo con ${nm} no habrías llegado, ni con ${mias.length>1?'dos dieces':'un 10'}: tendrías que subir también la media de los cuatro exámenes obligatorios.${mejor}</p>`}
  $('hr').innerHTML=`<div class="meta">${h}</div>${PRUEBA(r)?`<p><b>Además de la nota:</b> ${PRUEBA(r)[1]}</p>`:''}${t}<h3>Materias que suman en este grado</h3><p><b>Ponderan 0,2:</b> ${de2.map(esc).join(', ')||'ninguna'}.</p><p><b>Ponderan 0,1:</b> ${de1.map(esc).join(', ')||'ninguna'}.</p>${g[3]?`<p class="note">${{1:'Historia de España / Historia de la Filosofía: solo pondera Historia de la Filosofía.',2:'Lengua extranjera adicional: solo pondera Francés.',3:'La tabla oficial da dos pesos distintos para este doble grado: consúltalo en la UAM.'}[g[3]]}</p>`:''}`}
 function gradosE(i){const l=eR.filter(r=>r.u===$('hu').value).sort((a,b)=>a.t.localeCompare(b.t,'es'));$('ht').innerHTML=l.map(r=>`<option value="${r.i}">${esc(r.t)}</option>`).join('');if(i!=null)$('ht').value=i;meta()}
 function verE(m){modo=m;$('r1').hidden=m!==1;$('r2').hidden=m!==2;for(const i of[1,2]){$('m'+i).className=i===m?'on':'';$('m'+i).setAttribute('aria-pressed',i===m)}m===1?tiro():meta()}
@@ -645,12 +659,12 @@ function entro([M,G]){eM=M;eG=G;eR=ROWS.filter(r=>r.p!=null&&r.u5!=null);
  $('gm').innerHTML=[0,1,2,3,4].map(i=>`<div class="row"><select id="gs${i}" aria-label="Materia ${i+1}"><option value="">Elige materia</option>${o}</select><input id="gx${i}" inputmode="decimal" aria-label="Nota de la materia ${i+1}"></div>`).join('');
  const us=Object.entries(UN).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');$('gu').innerHTML='<option value="">Todas</option>'+us;$('hu').innerHTML=us;
  const g=store.get('pau-entro');ponE(g&&g.m?.length===5?g:ejE);
- const cambia=()=>{store.set('pau-entro',leeE());modo===1?tiro():meta()};
+ const cambia=()=>{store.set('pau-entro',leeE());avisoE();modo===1?tiro():meta()};
  for(const i of['gb','gf',...[0,1,2,3,4].flatMap(i=>['gs'+i,'gx'+i])])$(i).addEventListener('input',cambia);
- $('gr').onclick=()=>{ponE(ejE);cambia()};$('gu').oninput=$('gq').oninput=tiro;$('m1').onclick=()=>verE(1);$('m2').onclick=()=>verE(2);
+ $('gr').onclick=()=>{store.set('pau-paso',false);ponE(ejE);cambia()};$('gz').onclick=()=>{store.set('pau-paso',false);ponE({b:'',f:'',m:Array(5).fill(['',''])});cambia();$('gb').focus()};$('gu').oninput=$('gq').oninput=tiro;$('m1').onclick=()=>verE(1);$('m2').onclick=()=>verE(2);
  $('hu').oninput=()=>gradosE();$('ht').oninput=meta;
  $('gl').onclick=e=>{const b=e.target.closest('button');if(b){const r=ROWS[+b.dataset.i];$('hu').value=r.u;gradosE(r.i);verE(2);$('m2').focus({preventScroll:true});ir(MQ.matches?'r2':'entro')}};
- $('hu').value='UCM';gradosE(eR.find(r=>r.u==='UCM'&&r.t==='Enfermería')?.i);verE(1)}
+ avisoE();$('hu').value='UCM';gradosE(eR.find(r=>r.u==='UCM'&&r.t==='Enfermería')?.i);verE(1)}
 
 /* ponderaciones */
 const POND=fetch('ponderaciones.json').then(r=>r.json());
@@ -694,7 +708,9 @@ fetch('espera.json').then(r=>r.json()).then(E=>{
  let W=0;new ResizeObserver(()=>{const w=$('er').clientWidth;if(w!==W){W=w;pinta()}}).observe($('er'));
 }).catch(()=>{$('er').textContent='No se han podido cargar las notas de lista de espera. Recarga la página.'});
 
-$('f1').innerHTML=[['Acuerdo de admisión de las universidades públicas de Madrid 2026-27','https://www.comunidad.madrid/docs/2026-06/acuerdo-universidades-2026-2027.pdf'],['Real Decreto 534/2024, de acceso y admisión a la universidad','https://www.boe.es/eli/es/rd/2024/06/11/534'],['Notas de corte del Distrito Único por cursos (Comunidad de Madrid)','https://www.comunidad.madrid/educacion/hemeroteca-universitaria'],['Notas de corte 2026-27','https://www.comunidad.madrid/docs/2026-07/notas-de-corte-dum-2026-27.pdf'],['Programas académicos con recorrido sucesivo, grado + máster (UPM)','https://www.upm.es/FuturosEstudiantes/Estudios_Titulaciones/programasAcademicos'],['Ingeniería Industrial, grado + máster (UC3M)','https://uc3m.es/grado/parsi-tecnologias-industriales'],['Ponderaciones 2027-28 de las universidades públicas de Madrid (Comunidad de Madrid)','https://www.comunidad.madrid/docs/2026-11/ponderaciones-27-28_10-11-26.pdf'],['Llamamientos de lista de espera 2026-27 (UCM)','https://www.ucm.es/listas-de-espera'],['Notas de corte y lista de espera 2025-26 (UPM)','https://www.upm.es/gsfs/SFS35319'],['Notas de corte y primer reparto de lista de espera 2026-27 (UPM)','https://admision.upm.es/gsfs/SFS52878'],['Modificación de notas de corte por lista de espera 2026-27 (UAH)','https://transparencia.uah.es/export/sites/transparencia/es/.galleries/Informes-Planificacion/2026-5_ModifListaEspera.pdf'],['Calendario de acceso a la universidad (Comunidad de Madrid)','https://www.comunidad.madrid/educacion/calendario-acceso-universidad'],['Qué debo saber de la PAU (UAH)','https://uah.es/export/sites/uah/es/admision-y-ayudas/.galleries/Descargas-Acceso/Que_debo_saber_de_la_PAU.pdf'],['Calendario de preinscripción 2026-27 (UCM)','https://www.ucm.es/calendario-de-preinscripcion'],['Preinscripción 2026-27 (UCM)','https://www.ucm.es/preinscripcion-1'],['Listas de espera de la UCM en 2015 (casiMédicos)','https://www.casimedicos.com/ucm-informacion-y-consulta-de-lista-de-espera/'],['Acceso al distrito de Madrid en 2016 (casiMédicos)','https://www.casimedicos.com/acceso-al-distrito-universitario-de-madrid-2016/'],['Listas de espera de la UCM en 2018','https://www.ucm.es/data/cont/docs/3-2018-07-12-Informaci%C3%B3nListasEsperaFaseA%202018.pdf'],['Convocatoria extraordinaria de julio de 2018 (UCM)','https://www.ucm.es/data/cont/media/www/pag-113777/EvAU%20julio%202018%20Fase%20extraordinaria%20DEF.pdf'],['Calendario de admisión 2020-21 (URJC)','https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/Calendario%20admision%20distrito%20unico%20para%20curso%202020-21.pdf'],['Listas de espera de la UCM en 2020','https://www.ucm.es/campusvirtual/faq/listas-de-espera/entro-automaticamente-en-las-listas-de-espera-de-los-grados-ucm-o-tengo-que-hacer-algo'],['Listas de espera de la UAM en 2021 (Facultad de Ciencias)','https://uam.es/ss/Satellite?c=Page&cid=1242670217812&language=es&pagename=FacdCiencias%2FPage%2FUAM_contenidoFinal'],['Hilo sobre admisión de 2024 (casiMédicos)','https://www.casimedicos.com/foro/threads/distrito-universitario-de-madrid.27989/']].map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+$('f1').innerHTML=[['Normativa y calendario',[['Acuerdo de admisión de las universidades públicas de Madrid 2026-27','https://www.comunidad.madrid/docs/2026-06/acuerdo-universidades-2026-2027.pdf'],['Real Decreto 534/2024, de acceso y admisión a la universidad','https://www.boe.es/eli/es/rd/2024/06/11/534'],['Calendario de acceso a la universidad (Comunidad de Madrid)','https://www.comunidad.madrid/educacion/calendario-acceso-universidad'],['Qué debo saber de la PAU (UAH)','https://uah.es/export/sites/uah/es/admision-y-ayudas/.galleries/Descargas-Acceso/Que_debo_saber_de_la_PAU.pdf'],['Calendario de preinscripción 2026-27 (UCM)','https://www.ucm.es/calendario-de-preinscripcion'],['Preinscripción 2026-27 (UCM)','https://www.ucm.es/preinscripcion-1']]],
+['Notas de corte, ponderaciones y grados',[['Notas de corte del Distrito Único por cursos (Comunidad de Madrid)','https://www.comunidad.madrid/educacion/hemeroteca-universitaria'],['Notas de corte 2026-27','https://www.comunidad.madrid/docs/2026-07/notas-de-corte-dum-2026-27.pdf'],['Programas académicos con recorrido sucesivo, grado + máster (UPM)','https://www.upm.es/FuturosEstudiantes/Estudios_Titulaciones/programasAcademicos'],['Ingeniería Industrial, grado + máster (UC3M)','https://uc3m.es/grado/parsi-tecnologias-industriales'],['Ponderaciones 2027-28 de las universidades públicas de Madrid (Comunidad de Madrid)','https://www.comunidad.madrid/docs/2026-11/ponderaciones-27-28_10-11-26.pdf'],['Tasas y estudiantes nuevos de los grados (datos abiertos de la UPM)','https://opendata.upm.es/']]],
+['Listas de espera y años anteriores',[['Llamamientos de lista de espera 2026-27 (UCM)','https://www.ucm.es/listas-de-espera'],['Notas de corte y lista de espera 2025-26 (UPM)','https://www.upm.es/gsfs/SFS35319'],['Notas de corte y primer reparto de lista de espera 2026-27 (UPM)','https://admision.upm.es/gsfs/SFS52878'],['Modificación de notas de corte por lista de espera 2026-27 (UAH)','https://transparencia.uah.es/export/sites/transparencia/es/.galleries/Informes-Planificacion/2026-5_ModifListaEspera.pdf'],['Listas de espera de la UCM en 2015 (casiMédicos)','https://www.casimedicos.com/ucm-informacion-y-consulta-de-lista-de-espera/'],['Acceso al distrito de Madrid en 2016 (casiMédicos)','https://www.casimedicos.com/acceso-al-distrito-universitario-de-madrid-2016/'],['Listas de espera de la UCM en 2018','https://www.ucm.es/data/cont/docs/3-2018-07-12-Informaci%C3%B3nListasEsperaFaseA%202018.pdf'],['Convocatoria extraordinaria de julio de 2018 (UCM)','https://www.ucm.es/data/cont/media/www/pag-113777/EvAU%20julio%202018%20Fase%20extraordinaria%20DEF.pdf'],['Calendario de admisión 2020-21 (URJC)','https://www.urjc.es/images/EstudiarURJC/Admision_matricula/grado/Calendario%20admision%20distrito%20unico%20para%20curso%202020-21.pdf'],['Listas de espera de la UCM en 2020','https://www.ucm.es/campusvirtual/faq/listas-de-espera/entro-automaticamente-en-las-listas-de-espera-de-los-grados-ucm-o-tengo-que-hacer-algo'],['Listas de espera de la UAM en 2021 (Facultad de Ciencias)','https://uam.es/ss/Satellite?c=Page&cid=1242670217812&language=es&pagename=FacdCiencias%2FPage%2FUAM_contenidoFinal'],['Hilo sobre admisión de 2024 (casiMédicos)','https://www.casimedicos.com/foro/threads/distrito-universitario-de-madrid.27989/']]]].map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></div>`).join('');
 /* móvil: un apartado cada vez, con menú fijo y textos plegados */
 const NAV=[...document.querySelectorAll('nav a')].map(a=>[a.hash.slice(1),a.textContent]),TODO=[['inicio','Inicio'],...NAV,['fuentes','Fuentes']];
 const BANDAS=[...document.querySelectorAll('.band')];let grupo='inicio',deshacer=[];
